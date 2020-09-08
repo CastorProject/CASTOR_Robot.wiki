@@ -9,5 +9,7 @@ The order in which the pieces are printed and joined is as follows:
 The electronic of CASTOR is divided into different modules:
 
 • Arms and neck module
+
 • Head module
+
 • Perception module
