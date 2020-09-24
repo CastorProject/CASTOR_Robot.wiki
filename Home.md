@@ -33,6 +33,7 @@ The following components are required to build a CASTOR robot:
 
 CASTOR is a modular robot, a modular structure allows that if one part is damaged, there is no need to replace the entire robot.  Let's get [Build](https://github.com/CastorProject/CASTOR_Robot/wiki/Building) the structure.
 
+## CASTOR robot images
 Once the structure is built, continue with the copying of the images from the CASTOR robot into the SD cards. The image contains Raspbian Buster, ROS melodic and CASTOR packages compiled.
 
 ## License
