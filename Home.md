@@ -14,7 +14,7 @@ The following components are required to build a CASTOR robot:
 | SMPS2Dynamixel: Power Supply          | 1 |
 | U2D2Dynamixel Programmer              | 1 |
 | Servomotor TowerPro MG996R            | 5 |
-| Servo Extension Lead Wire Cable       | 1 |
+| Servo Extension Lead Wire Cable       | 5 |
 | OPSORO Board                          | 1 |
 | Raspberry Pi 3 Model B+               | 2 |
 | SD Card 64Gb                          | 2 |
