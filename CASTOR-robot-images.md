@@ -4,6 +4,23 @@ Download images from ''
 
 BalenaEtcher is recommended to copy the image into the SD Cards (https://www.balena.io/etcher/).
 
-Now clone the following repositories for last updates of CASTOR robot
+Now clone the following repositories for last updates of CASTOR robot.
 
 ## CASTOR robot Repositories
+For convenience, the CASTOR robot's functionalities were divided into different repositories:
+
+* Dynamixel motors Repository
+
+`git clone https://github.com/CastorProject/castor-motors.git`
+
+* Face motors Repository
+
+`git clone https://github.com/CastorProject/botbuilder.git`
+
+* Eyes Repository
+
+`git clone https://github.com/CastorProject/opsoro-workbench.git`
+
+* Telegram interface Repository
+
+`git clone https://github.com/CastorProject/castor-telegram.git`
