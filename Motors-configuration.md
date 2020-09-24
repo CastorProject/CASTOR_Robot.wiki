@@ -17,7 +17,7 @@ and the baud rate (1000000) with Dynamixel Wizard software (https://emanual.robo
   - max: maximum value of the motor registered.
   - init: min o max value in where the hinge set is in the lowest position.
 
-(These values must guarantee that the hinge set does not have contact with the motor or the actuation support system).
+(These values must guarantee that the hinge set does not have contact with another part of the CASTOR robot).
 
 ## License
 CASTOR is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License based on the work ["An Open-Source Social Robot Based on Compliant Soft Robotics for Therapy with Children with ASD"](https://doi.org/10.3390/act9030091). To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode 
