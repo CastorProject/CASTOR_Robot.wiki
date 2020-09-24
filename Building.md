@@ -6,6 +6,7 @@ The order in which the pieces are printed and joined is as follows:
 
 ![a](https://github.com/CastorProject/castor-design/blob/master/SCHEME.png)
 
+Tendons are placed around the slewing bearings in the arms to increase their stiffness. These tendons are made of Filaflex 2.85 mm filament and 1.5 mm nylon thread twinned around it.
 
 ## License
 CASTOR is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License based on the work ["An Open-Source Social Robot Based on Compliant Soft Robotics for Therapy with Children with ASD"](https://doi.org/10.3390/act9030091). To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode 
