@@ -1,5 +1,13 @@
 ## Dynamixel motors
-1. Change the motor's ids (Frontal ID: 1 - Posterior ID: 2) and the baud rate (1000000) with Dynamixel Wizard software (https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_wizard2/). For the connection, you can follow this tutorial http://emanual.robotis.com/docs/en/software/rplus1/dynamixel_wizard/
+1. Change the motor's ids as follows:
+> 1. Frontal ID: 1 - 
+> 1.Posterior ID: 2)
+> 1.
+> 1.
+> 1.
+> 1.
+
+and the baud rate (1000000) with Dynamixel Wizard software (https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_wizard2/). For the connection, you can follow this tutorial http://emanual.robotis.com/docs/en/software/rplus1/dynamixel_wizard/
 
 2. Adjust the range of motion of the motor with the hinge set in order to that this range does not present a change of 0 to 4095
 
