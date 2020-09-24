@@ -4,3 +4,6 @@ Download images from ''
 
 BalenaEtcher is recommended to copy the image into the SD Cards (https://www.balena.io/etcher/).
 
+Now clone the following repositories for last updates of CASTOR robot
+
+## CASTOR robot Repositories
