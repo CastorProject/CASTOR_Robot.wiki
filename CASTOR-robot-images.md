@@ -3,3 +3,4 @@ Once the structure is built, continue with the copying of the images from the CA
 Download images from ''
 
 BalenaEtcher is recommended to copy the image into the SD Cards (https://www.balena.io/etcher/).
+
