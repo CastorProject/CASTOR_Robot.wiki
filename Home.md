@@ -29,7 +29,7 @@ The following components are required to build a CASTOR robot:
 | USB Female                            | 1 |
 | Terminal Block                        | 2 |
 | Jumper Wire                           | 20 |
-| Speaker 4[Ohm], 5[W]                  | 1 | 
+| Speaker 4[Ω], 5[W]                  | 1 | 
 | Conductive Sheet (Velostat)           | 1 |
 
 CASTOR is a modular robot, a modular structure allows that if one part is damaged, there is no need to replace the entire robot.  Let's get [Build](https://github.com/CastorProject/CASTOR_Robot/wiki/Building) the structure.
