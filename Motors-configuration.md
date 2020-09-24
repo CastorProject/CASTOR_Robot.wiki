@@ -10,14 +10,14 @@
 
 and the baud rate (1000000) with Dynamixel Wizard software (https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_wizard2/). For the connection, you can follow this tutorial http://emanual.robotis.com/docs/en/software/rplus1/dynamixel_wizard/
 
-2. Adjust the range of motion of the motor with the hinge set in order to that this range does not present a change of 0 to 4095
+2. Adjust the range of motion of the motor with the hinge set in order to that this range does not present a change of 0 to 4095.
 
 3. Modify the file head_arm_controller.yaml located in the castor-motors/dynamixel_controllers/config/ folder. The parameters which you must modify are min, max and init.
-  - min: minimum value of the motor registered
-  - max: maximum value of the motor registered
-  - init: min o max value in where the hinge set is in the lowest position
+  - min: minimum value of the motor registered.
+  - max: maximum value of the motor registered.
+  - init: min o max value in where the hinge set is in the lowest position.
 
-(These values must guarantee that the hinge set does not have contact with the motor or the actuation support system)
+(These values must guarantee that the hinge set does not have contact with the motor or the actuation support system).
 
 ## License
 CASTOR is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License based on the work ["An Open-Source Social Robot Based on Compliant Soft Robotics for Therapy with Children with ASD"](https://doi.org/10.3390/act9030091). To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode 
