@@ -4,7 +4,7 @@ The following components are required to build a CASTOR robot:
 
 | Component                             | Quantity |
 | -------------                         | ------------- |
-| Pneumatic pistons                     | 2 |
+| Pneumatic Pistons                     | 2 |
 | Bearing DiIn6-DiO16                   | 4 |
 | Bearing DiIn5-DiO19                   | 12 |
 | PLA Filament                          | - |
