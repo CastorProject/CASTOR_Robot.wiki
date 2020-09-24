@@ -6,7 +6,7 @@ The order in which the pieces are printed and joined is as follows:
 
 ![a](https://github.com/CastorProject/castor-design/blob/master/SCHEME.png)
 
-Tendons are placed around the slewing bearings in the arms to increase their stiffness. These tendons are made of Filaflex 2.85 mm filament and 1.5 mm nylon thread twinned around it.
+Tendons are placed around the slewing bearings in the arms to increase their stiffness. These tendons are made of Filaflex 2.85 mm filament and Sufix 832  twinned around it.
 
 Let's continue with the [next](https://github.com/CastorProject/CASTOR_Robot/wiki/CASTOR-robot-SD-cards-images) step.
 
