@@ -2,23 +2,33 @@ Welcome to the CASTOR Robot wiki! The documentation for the CASTOR project.
 
 The following components are required to build a CASTOR robot:
 
-| Component                      | Quantity |
-| -------------                  | ------------- |
-| Pneumatic pistons              | 2 |
-| Bearing DiIn6-DiO16            | 4 |
-| Bearing DiIn5-DiO19            | 12 |
-| PLA Filament 1,75mm            | - |
-| Filaflex 2,85mm                | - |
-| Dynamixel AX-12W               | 7 |
-| Dynamixel AX/MX 3Pin Bus Hub   | 1 |
-| SMPS2Dynamixel: Power Supply   | 1 |
-| U2D2Dynamixel Programmer       | 1 |
-| Servomotor TowerPro MG996R     | 5 |
-| OPSORO Board                   | 1 |
-| Raspberry Pi 3 Model B+        | 2 |
-| SD Card 64Gb                   | 2 |
-| Adafruit Animated Eyes Bonnet  | 1 |
-| Adafruit TFT LCD Display       | 2 |
+| Component                             | Quantity |
+| -------------                         | ------------- |
+| Pneumatic pistons                     | 2 |
+| Bearing DiIn6-DiO16                   | 4 |
+| Bearing DiIn5-DiO19                   | 12 |
+| PLA Filament                          | - |
+| Filaflex 2,85mm                       | - |
+| Dynamixel AX-12W                      | 7 |
+| Dynamixel AX/MX 3Pin Bus Hub          | 1 |
+| SMPS2Dynamixel: Power Supply          | 1 |
+| U2D2Dynamixel Programmer              | 1 |
+| Servomotor TowerPro MG996R            | 5 |
+| Servo Extension Lead Wire Cable       | 1 |
+| OPSORO Board                          | 1 |
+| Raspberry Pi 3 Model B+               | 2 |
+| SD Card 64Gb                          | 2 |
+| Adafruit Animated Eyes Bonnet         | 1 |
+| Adafruit TFT LCD Display              | 2 |
+| DC- DC Adjustable 4–36 V to 1.25–36 V | 1 |
+| Power Supply 12V 10A                  | 1 |
+| USB to micro USB A 30cm               | 1 |
+| Patch Cord                            | 1 |
+| USB Female                            | 1 |
+| Terminal Block                        | 2 |
+| Jumper Wire                           | 20 |
+| Speaker 4[Ohm], 5[W]                  | 1 | 
+| Conductive Sheet (Velostat)           | 1 |
 
 CASTOR is a modular robot, a modular structure allows that if one part is damaged, there is no need to replace the entire robot.  Let's get [Build](https://github.com/CastorProject/CASTOR_Robot/wiki/Building) the structure.
 
