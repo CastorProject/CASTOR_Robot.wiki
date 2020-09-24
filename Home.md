@@ -1,6 +1,6 @@
 Welcome to the CASTOR Robot wiki! The documentation for the CASTOR project.
 
-The components needed to build the CASTOR robot are:
+The following components are required to build a CASTOR robot:
 
 | Component                      | Quantity |
 | -------------                  | ------------- |
