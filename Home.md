@@ -10,6 +10,7 @@ The following components are required to build a CASTOR robot:
 | PLA Filament                          | - |
 | TPU Filament                          | - |
 | Filaflex 2,85mm                       | - |
+| Advanced Superline BraidSufix 832     | - |
 | Dynamixel AX-12W                      | 7 |
 | Dynamixel AX/MX 3Pin Bus Hub          | 1 |
 | SMPS2Dynamixel: Power Supply          | 1 |
