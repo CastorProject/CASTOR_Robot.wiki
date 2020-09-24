@@ -1,12 +1,12 @@
 ## Dynamixel motors
 1. Change the motor's ids as follows:
 * Neck motor ID: 1 
-* Right Shoulder Roll ID: 2
-* Right Shoulder Pitch ID: 3 
-* Right Elbow Pitch ID: 4
-* Left Shoulder Roll ID: 5 
-* Left Shoulder Pitch ID: 6 
-* Left Elbow Pitch ID: 7
+* Right Shoulder Roll motor ID: 2
+* Right Shoulder Pitch motor ID: 3 
+* Right Elbow Pitch motor ID: 4
+* Left Shoulder Roll motor ID: 5 
+* Left Shoulder Pitch motor ID: 6 
+* Left Elbow Pitch motor ID: 7
 
 and the baud rate (1000000) with Dynamixel Wizard software (https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_wizard2/). For the connection, you can follow this tutorial http://emanual.robotis.com/docs/en/software/rplus1/dynamixel_wizard/
 
