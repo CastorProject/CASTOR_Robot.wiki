@@ -1,5 +1,5 @@
 ## Dynamixel motors
-1. With Dynamixel Wizard software (https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_wizard2/)Change the baud rate to 1000000 and the motor's ids as follows:
+1. With Dynamixel Wizard software (https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_wizard2/) change the baud rate to 1000000 and the motor's ids as follows:
 * Neck motor ID: 1 
 * Right Shoulder Roll motor ID: 2
 * Right Shoulder Pitch motor ID: 3 
