@@ -4,10 +4,13 @@ Download images from ''
 
 BalenaEtcher is recommended to copy the image into the SD Cards (https://www.balena.io/etcher/).
 
-Once the SD CARDS are cloned. Now clone the following repositories for last updates of CASTOR robot:
+Once you have the SD Cards. Now clone the following repositories for last updates of CASTOR robot:
 
 ## CASTOR robot Repositories
 For convenience, the CASTOR robot's functionalities were divided into different repositories:
+
+IMPORTANT!!
+Clone repositories on SD 1:
 
 * Dynamixel motors Repository
 
