@@ -21,6 +21,10 @@ For convenience, the CASTOR robot's functionalities were divided into different 
 
 `git clone https://github.com/CastorProject/opsoro-workbench.git`
 
+* OnoHat Board Repository
+
+`git clone https://github.com/CastorProject/opsoro-workbench.git`
+
 Let's continue with the [motors](https://github.com/CastorProject/CASTOR_Robot/wiki/Motors-configuration) configuration.
 
 ## License
