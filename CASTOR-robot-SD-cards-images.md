@@ -17,13 +17,13 @@ For convenience, the CASTOR robot's functionalities were divided into different 
 
 `git clone https://github.com/CastorProject/botbuilder.git`
 
-* Eyes Repository
+* Eyes and OnoHat Board Repository
 
 `git clone https://github.com/CastorProject/opsoro-workbench.git`
 
-* OnoHat Board Repository
+* Telegram Repository
 
-`git clone https://github.com/CastorProject/opsoro-workbench.git`
+`git clone https://github.com/CastorProject/castor-telegram.git`
 
 Let's continue with the [motors](https://github.com/CastorProject/CASTOR_Robot/wiki/Motors-configuration) configuration.
 
