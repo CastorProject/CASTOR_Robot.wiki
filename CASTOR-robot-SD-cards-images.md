@@ -12,11 +12,11 @@ For convenience, the CASTOR robot's functionalities were divided into different 
 IMPORTANT!!
 Clone repositories on SD 1:
 
-* Dynamixel motors Repository
+* Dynamixel Motors Repository
 
 `git clone https://github.com/CastorProject/castor-motors.git`
 
-* Face motors Repository
+* Face Motors Repository
 
 `git clone https://github.com/CastorProject/botbuilder.git`
 
