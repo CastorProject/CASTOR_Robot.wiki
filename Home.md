@@ -16,20 +16,23 @@ The following components are required to build a CASTOR robot:
 | SMPS2Dynamixel: Power Supply          | 1 |
 | U2D2Dynamixel Programmer              | 1 |
 | Servomotor TowerPro MG996R            | 5 |
-| Servo Extension Lead Wire Cable       | 5 |
-| Raspberry Pi 3 Model B+               | 2 |
-| SD Card 64Gb                          | 2 |
-| OPSORO Board                          | 1 |
-| Adafruit Animated Eyes Bonnet         | 1 |
-| Adafruit TFT LCD Display              | 2 |
-| Power Supply 12V 5A                   | 1 |
-| DC- DC Adjustable 4–36 V to 1.25–36 V | 1 |
-| USB to micro USB A 30cm               | 1 |
+| Pneumatic Pistons                     | 2 |
+| Bearing DiIn6-DiO16                   | 4 |
+| Bearing DiIn5-DiO19                   | 12 |
+| PLA Filament                          | - |
+| TPU Filament                          | - |
+| Filaflex 2,85mm                       | - |
+| Advanced Superline Braid Sufix 832    | - |
+| Dynamixel AX-12W                      | 7 |
+| Dynamixel AX/MX 3Pin Bus Hub          | 1 |
+| SMPS2Dynamixel: Power Supply          | 1 |
+| U2D2Dynamixel Programmer              | 1 |
+| Servomotor TowerPro MG996R            | 5 |
 | Patch Cord                            | 1 |
 | USB Female                            | 1 |
 | Terminal Block                        | 2 |
 | Jumper Wire                           | 20 |
-| Speaker 4[Ω], 5[W]                  | 1 | 
+| Speaker 4[Ω], 5[W]                    | 1 | 
 | Conductive Sheet (Velostat)           | 1 |
 
 CASTOR is a modular robot, a modular structure allows that if one part is damaged, there is no need to replace the entire robot.  
