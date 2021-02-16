@@ -1,6 +1,6 @@
 Once the stucture is built, let's continue with copy of the images from the CASTOR robot into the SD cards. The image contains Raspbian Buster, ROS melodic and CASTOR packages compiled.
 
-Download images from (https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/ElgxDor2JGJDtSjxkdQFaUIB4syOMG5ufegW6Zwb0H9c_g?e=SKbToi)
+Download images from [SD images](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/ElgxDor2JGJDtSjxkdQFaUIB4syOMG5ufegW6Zwb0H9c_g?e=SKbToi)
 
 BalenaEtcher is recommended to copy the image into the SD Cards (https://www.balena.io/etcher/).
 
