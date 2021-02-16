@@ -9,10 +9,13 @@ The order in which the pieces are printed and joined is as follows:
 Tendons are placed around the slewing bearings in the arms to increase their stiffness. These tendons are made of Filaflex 2.85 mm filament and Sufix 832  twinned around it.
 
 The following are gifs that explain the assembly of each of the parts:
+
 Base:
 ![caption](https://github.com/CastorProject/castor-design/blob/master/gifs/base.gif)
+
 Arm:
 ![caption](https://github.com/CastorProject/castor-design/blob/master/gifs/arm.gif)
+
 Head:
 ![caption](https://github.com/CastorProject/castor-design/blob/master/gifs/head.gif)
 
