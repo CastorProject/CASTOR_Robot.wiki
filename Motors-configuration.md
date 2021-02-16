@@ -10,11 +10,9 @@
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/CASTOR_Robot.svg)
 
-For the connection, you can follow this tutorial http://emanual.robotis.com/docs/en/software/rplus1/dynamixel_wizard/ 
+For the PC connection, you can follow this tutorial http://emanual.robotis.com/docs/en/software/rplus1/dynamixel_wizard/ 
 
-2. Adjust the range of motion of the motor with the hinge set in order to that this range does not present a change of 0 to 4095.
-
-3. Modify the file head_arm_controller.yaml located in the castor-motors/dynamixel_controllers/config/ folder. The parameters which you must modify are min, max and init.
+2. Adjust the range of motion of the moto and stablish the next parameters:
   - min: minimum value of the motor registered.
   - max: maximum value of the motor registered.
   - init: min o max value in where the hinge set is in the lowest position.
