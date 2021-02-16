@@ -11,7 +11,7 @@ Please follow the next steps to connect all electronic components.
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power_CASTOR.svg)
 
-
+### Dynamixel Motors
 
 ## CASTOR robot Repositories
 For convenience, the CASTOR robot's functionalities were divided into different repositories:
