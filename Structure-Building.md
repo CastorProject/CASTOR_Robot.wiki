@@ -4,7 +4,7 @@ The structure is made of PLA plastic and piece #30 is made of TPU plastic, print
 
 The order in which the pieces are printed and joined is as follows:
 
-![a](https://github.com/CastorProject/castor-design/blob/master/SCHEME.png)
+![a](https://github.com/CastorProject/castor-design/blob/master/SCHEME.pdf)
 
 Tendons are placed around the slewing bearings in the arms to increase their stiffness. These tendons are made of Filaflex 2.85 mm filament and Sufix 832  twinned around it.
 
