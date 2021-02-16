@@ -10,15 +10,15 @@ Tendons are placed around the slewing bearings in the arms to increase their sti
 
 The following are gifs that explain the assembly of each of the parts:
 
-Base:
+**Base**:
 
 ![caption](https://github.com/CastorProject/castor-design/blob/master/gifs/base.gif)
 
-Arm:
+**Arm**:
 
 ![caption](https://github.com/CastorProject/castor-design/blob/master/gifs/arm.gif)
 
-Head:
+**Head**:
 
 ![caption](https://github.com/CastorProject/castor-design/blob/master/gifs/head.gif)
 
