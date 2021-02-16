@@ -12,7 +12,7 @@
 
 For the PC connection, you can follow this tutorial http://emanual.robotis.com/docs/en/software/rplus1/dynamixel_wizard/ 
 
-2. Adjust the range of motion of the moto and stablish the next parameters:
+2. Adjust the range of motion of the motor and stablish the next parameters:
   - min: minimum value of the motor registered.
   - max: maximum value of the motor registered.
   - init: min o max value in where the hinge set is in the lowest position.
