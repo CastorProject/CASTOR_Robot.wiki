@@ -8,9 +8,19 @@ BalenaEtcher is recommended to copy the image into the SD Cards (https://www.bal
 Please follow the next steps to connect all electronic components.
 
 ### U2D2 Dynamixel - Raspberry Pi 1
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Raspberry_Pi_U2D2.svg)
+
 ### Adafruit Snake Eyes Bonnet - TFT Screens
+
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/TFTScreens_EyesBonnet.svg)
+
 ### Adafruit Snake Eyes Bonnet - Raspberry Pi 2
+
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/EyesBonnet_RaspberryPi.svg)
+
 ### Dynamixel Motors
+
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Dynamixel_Network.svg)
 
 ## How to Power Up CASTOR?
 
