@@ -18,7 +18,7 @@ Please follow the next steps to connect all electronic components.
 ### Adafruit Snake Eyes Bonnet - TFT Screens
 For assembly Adafruit Snake Eyes Bonnet with TFT Screens, please follow this [tutorial](https://learn.adafruit.com/animated-snake-eyes-bonnet-for-raspberry-pi/hardware-assembly)
 
-![image]<img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/TFTScreens_EyesBonnet.svg" width="100" height="100">
+<img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/TFTScreens_EyesBonnet.svg" width="500" height="500">
 
 ### Adafruit Snake Eyes Bonnet - Raspberry Pi 2
 
