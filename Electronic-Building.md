@@ -7,6 +7,9 @@ BalenaEtcher is recommended to copy the image into the SD Cards (https://www.bal
 ## Components Connection
 Please follow the next steps to connect all electronic components.
 
+### U2D2 Dynamixel - Raspberry Pi 1
+### Adafruit Snake Eyes Bonnet - Raspberry Pi 2
+### Adafruit Snake Eyes Bonnet - TFT Screens
 ### Dynamixel Motors
 
 ## How to Power Up CASTOR?
