@@ -1,5 +1,3 @@
-## How to Power Up CASTOR robot?
-
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power_CASTOR.svg)
 
 ## License
