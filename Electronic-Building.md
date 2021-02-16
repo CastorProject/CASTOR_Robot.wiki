@@ -5,6 +5,7 @@ Download images from [SD images](https://pruebacorreoescuelaingeduco-my.sharepoi
 BalenaEtcher is recommended to copy the image into the SD Cards (https://www.balena.io/etcher/).
 
 ## Components Connection
+Please follow the next steps to connect all electronic components.
 
 ## How to Power Up CASTOR?
 
