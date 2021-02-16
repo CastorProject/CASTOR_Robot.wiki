@@ -7,11 +7,11 @@ BalenaEtcher is recommended to copy the image into the SD Cards (https://www.bal
 ## Components Connection
 Please follow the next steps to connect all electronic components.
 
+### Dynamixel Motors
+
 ## How to Power Up CASTOR?
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power_CASTOR.svg)
-
-### Dynamixel Motors
 
 ## CASTOR robot Repositories
 For convenience, the CASTOR robot's functionalities were divided into different repositories:
