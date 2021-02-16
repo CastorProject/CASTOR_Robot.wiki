@@ -1,4 +1,6 @@
-## Dynamixel motors
+Once the structure is built, continue with Dynamixel motor configuration.
+
+## Dynamixel Motors Configuration
 1. With Dynamixel Wizard software (https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_wizard2/) change the baud rate to 1'000.000 and the motor's ids as follows:
 * Neck motor ID: 1 
 * Right Shoulder Roll motor ID: 2
