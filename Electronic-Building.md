@@ -1,0 +1,1 @@
+![a](https://github.com/CastorProject/castor-design/blob/master/SCHEME.png)
