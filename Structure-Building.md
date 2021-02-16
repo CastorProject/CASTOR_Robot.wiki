@@ -1,6 +1,6 @@
 Build a CASTOR robot by yourself!
 
-The structure is made of PLA plastic and piece 30 is made of TPU plastic, printable on 3D printers. The full set of parts is available in the repository [castor-design](https://github.com/CastorProject/castor-design) as StereoLithography (.STL) files. 
+The structure is made of PLA plastic and piece #30 is made of TPU plastic, printable on 3D printers. The full set of parts is available in the repository [castor-design](https://github.com/CastorProject/castor-design) as StereoLithography (.STL) files. 
 
 The order in which the pieces are printed and joined is as follows:
 
