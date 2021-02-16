@@ -1,5 +1,3 @@
-## How to connect to CASTOR robot?
-
 ## CASTOR robot Repositories
 For convenience, the CASTOR robot's functionalities were divided into different repositories:
 
