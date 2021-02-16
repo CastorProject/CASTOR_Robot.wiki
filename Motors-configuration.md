@@ -1,7 +1,7 @@
 Once the structure is built, continue with Dynamixel motor configuration.
 
 ## Dynamixel Motors Configuration
-1. With Dynamixel Wizard software (https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_wizard2/) change the baud rate to 1'000.000 and the motor's ids as follows:
+1. With Dynamixel Wizard [software](https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_wizard2/) change the baud rate to 1'000.000 and the motor's ids as follows:
 * Neck motor ID: 1 
 * Right Shoulder Roll motor ID: 2
 * Right Shoulder Pitch motor ID: 3 
@@ -12,7 +12,7 @@ Once the structure is built, continue with Dynamixel motor configuration.
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/CASTOR_Robot.svg)
 
-For the PC connection, you can follow this tutorial http://emanual.robotis.com/docs/en/software/rplus1/dynamixel_wizard/ 
+For the PC connection, you can follow this [tutorial](http://emanual.robotis.com/docs/en/software/rplus1/dynamixel_wizard/)
 
 2. Adjust the range of motion of the motor and stablish the next parameters:
   - min: minimum value of the motor registered.
