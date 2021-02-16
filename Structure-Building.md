@@ -11,12 +11,15 @@ Tendons are placed around the slewing bearings in the arms to increase their sti
 The following are gifs that explain the assembly of each of the parts:
 
 Base:
+
 ![caption](https://github.com/CastorProject/castor-design/blob/master/gifs/base.gif)
 
 Arm:
+
 ![caption](https://github.com/CastorProject/castor-design/blob/master/gifs/arm.gif)
 
 Head:
+
 ![caption](https://github.com/CastorProject/castor-design/blob/master/gifs/head.gif)
 
 Let's continue with the [next](https://github.com/CastorProject/CASTOR_Robot/wiki/CASTOR-robot-SD-cards-images) step.
