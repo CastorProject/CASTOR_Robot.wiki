@@ -15,7 +15,7 @@ For the PC connection, you can follow this tutorial http://emanual.robotis.com/d
 2. Adjust the range of motion of the motor and stablish the next parameters:
   - min: minimum value of the motor registered.
   - max: maximum value of the motor registered.
-  - init: min o max value in where the hinge set is in the lowest position.
+  - init: initial value of the motor registered.
 
 (These values must guarantee that the hinge set does not have contact with another part of the CASTOR robot).
 
