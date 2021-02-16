@@ -1,1 +1,1 @@
-![a](https://github.com/CastorProject/castor-design/blob/master/SCHEME.png)
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power%20CASTOR%20Final.svg)
