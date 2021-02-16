@@ -8,6 +8,8 @@
 * Left Shoulder Pitch motor ID: 6 
 * Left Elbow Pitch motor ID: 7
 
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/CASTOR_Robot.svg)
+
 For the connection, you can follow this tutorial http://emanual.robotis.com/docs/en/software/rplus1/dynamixel_wizard/ 
 
 2. Adjust the range of motion of the motor with the hinge set in order to that this range does not present a change of 0 to 4095.
