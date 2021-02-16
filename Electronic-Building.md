@@ -22,7 +22,7 @@ For assembly Adafruit Snake Eyes Bonnet with TFT Screens, please follow this [tu
 
 ### Adafruit Snake Eyes Bonnet - Raspberry Pi 2
 
-![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/EyesBonnet_RaspberryPi.svg)
+<img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/EyesBonnet_RaspberryPi.svg" width="500" height="500">
 
 ## How to Power Up CASTOR?
 
