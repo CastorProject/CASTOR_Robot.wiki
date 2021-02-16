@@ -16,18 +16,6 @@ The following components are required to build a CASTOR robot:
 | SMPS2Dynamixel: Power Supply          | 1 |
 | U2D2Dynamixel Programmer              | 1 |
 | Servomotor TowerPro MG996R            | 5 |
-| Pneumatic Pistons                     | 2 |
-| Bearing DiIn6-DiO16                   | 4 |
-| Bearing DiIn5-DiO19                   | 12 |
-| PLA Filament                          | - |
-| TPU Filament                          | - |
-| Filaflex 2,85mm                       | - |
-| Advanced Superline Braid Sufix 832    | - |
-| Dynamixel AX-12W                      | 7 |
-| Dynamixel AX/MX 3Pin Bus Hub          | 1 |
-| SMPS2Dynamixel: Power Supply          | 1 |
-| U2D2Dynamixel Programmer              | 1 |
-| Servomotor TowerPro MG996R            | 5 |
 | Patch Cord                            | 1 |
 | USB Female                            | 1 |
 | Terminal Block                        | 2 |
