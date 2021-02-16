@@ -24,9 +24,11 @@ For assembly Adafruit Snake Eyes Bonnet with TFT Screens, please follow this [tu
 
 <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/EyesBonnet_RaspberryPi.svg" width="400" height="400">
 
-## How to Power Up CASTOR?
+## How to Power Up CASTOR robot?
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power_CASTOR.svg)
+
+## How to connect to CASTOR robot?
 
 ## CASTOR robot Repositories
 For convenience, the CASTOR robot's functionalities were divided into different repositories:
