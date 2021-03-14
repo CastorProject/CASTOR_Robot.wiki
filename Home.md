@@ -23,8 +23,9 @@ The following components are required to build a CASTOR robot:
 | Power Supply 12V and >5A                               | 1 |
 | Adafruit Animated Eyes Bonnet                          | 1 |
 | TFT Screen 240x240 for Adafruit Animated Eyes Bonnet   | 2 |
+| USB-A to Micro-USB Cable                               | 1 |
 | Ethernet LAN Cable                                     | 1 |
-| USB Female                                             | 1 |
+| USB Socket Jack Connector Type A Female PCB Mount      | 1 |
 | Terminal Block                                         | 2 |
 | Jumper Wire                                            | 20 |
 | Speaker 4[Ω], 5[W]                                     | 1 | 
