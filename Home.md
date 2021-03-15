@@ -13,12 +13,12 @@ The following components are required to build a CASTOR robot:
 | Advanced Superline Braid Sufix 832                     | - |
 | Dynamixel AX-12W                                       | 7 |
 | Dynamixel AX/MX 3Pin Bus Hub                           | 1 |
-| SMPS2 Dynamixel: Power Supply                           | 1 |
-| U2D2 Dynamixel Programmer                               | 1 |
+| SMPS2 Dynamixel: Power Supply                          | 1 |
+| U2D2 Dynamixel Programmer                              | 1 |
 | Servomotor TowerPro MG996R                             | 5 |
 | Servo Extension Lead Wire Cable                        | 5 |
 | Raspberry Pi 3 Model B+                                | 2 |
-| SD 64 GB                                               | 2 |
+| SD Card 64 GB                                          | 2 |
 | Opsoro Board                                           | 1 |
 | LM2596 DC-DC Voltage Regulator Adjustable              | 1 |
 | Power Supply 12V and >5A                               | 1 |
