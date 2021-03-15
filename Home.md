@@ -18,6 +18,7 @@ The following components are required to build a CASTOR robot:
 | Servomotor TowerPro MG996R                             | 5 |
 | Servo Extension Lead Wire Cable                        | 5 |
 | Raspberry Pi 3 Model B+                                | 2 |
+| SD 64 GB                                               | 2 |
 | Opsoro Board                                           | 1 |
 | LM2596 DC-DC Voltage Regulator Adjustable              | 1 |
 | Power Supply 12V and >5A                               | 1 |
