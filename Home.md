@@ -1,4 +1,4 @@
-Welcome to the CASTOR Robot wiki! The documentation for the CASTOR project.
+Welcome to the CASTOR Robot wiki! The documentation for the CASTOR robot.
 
 This wiki is divided into the following sections:
 
