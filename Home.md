@@ -2,13 +2,13 @@ Welcome to the CASTOR Robot wiki! The documentation for the CASTOR project.
 
 This wiki is divided into the following sections:
 
-1. Components to Build your CASTOR Robot
-2. Structure Building
-3. Motors Configuration
-4. Electronic Building
-5. How to Power Up CASTOR Robot?
-6. How to Connect to CASTOR Robot?
-7. Updating CASTOR Robot
+1. [Components to Build your CASTOR Robot](https://github.com/CastorProject/CASTOR_Robot/wiki/Components-to-Build-your-CASTOR-Robot)
+2. [Structure Building](https://github.com/CastorProject/CASTOR_Robot/wiki/Structure-Building)
+3. [Motors Configuration](https://github.com/CastorProject/CASTOR_Robot/wiki/Motors-Configuration)
+4. [Electronic Building](https://github.com/CastorProject/CASTOR_Robot/wiki/Electronic-Building)
+5. [How to Power Up CASTOR Robot?](https://github.com/CastorProject/CASTOR_Robot/wiki/How-to-Power-Up-CASTOR-Robot%3F)
+6. [How to Connect to CASTOR Robot?](https://github.com/CastorProject/CASTOR_Robot/wiki/How-to-Connect-to-CASTOR-Robot%3F)
+7. [Updating CASTOR Robot](https://github.com/CastorProject/CASTOR_Robot/wiki/Updating-CASTOR-Robot)
 
 
 ## License
