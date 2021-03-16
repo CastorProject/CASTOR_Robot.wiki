@@ -30,3 +30,5 @@ The following components are required to build a CASTOR robot:
 | Speaker 4[Ω], 5[W]                                     | 1 | 
 | Red Black Wire Electric Extend Cord, 20 AWG            | - |
 | Conductive Sheet (Velostat)                            | - |
+
+Let's get [Build](https://github.com/CastorProject/CASTOR_Robot/wiki/Structure-Building) the structure.
