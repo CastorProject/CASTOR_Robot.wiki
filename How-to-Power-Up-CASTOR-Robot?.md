@@ -2,7 +2,7 @@ To Power up CASTOR please follow the
 
 <div align="center">
  <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/LM2596_5v.svg" width="400" height="200">
-<p>Fig.1 LM2596 Module Voltage Adjusment</p>
+<p>Fig. 1 LM2596 Module Voltage Adjusment</p>
 </div>
 
 
