@@ -23,6 +23,12 @@ To turn on the robot please follow the instructions below:
 
 2. Build the distribution board, the board was made in Eagle. Download the schematic and the board [here](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/EpzXpuMsV-lPmwRWWlayTxcBrLNh9qNeBbnwqIMIHUGATA?e=mZ7bMF). You can also follow this [tutorial](https://www.youtube.com/watch?v=f95i88OSWB4) for the soldering of the components. On the other hand, solder the **Power Plug Assembly, 2.6mm Dia** using the **Red Black Wire Electric Extend Cord, 20 AWG**
 
+3. Now make the following connections:
+> a. Connect the USB from the distribution board to the raspberry pi.
+> b. Use the cable to connect from the output of the distribution board to the opsoro
+> c. Use the cable and the plug to connect the distribution board to the u2d2
+> d. Finally connect the 12V power supply to the distribution board.
+
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power_CASTOR.svg)
 
 Let's continue with [How to Connect to CASTOR Robot?](https://github.com/CastorProject/CASTOR_Robot/wiki/How-to-Connect-to-CASTOR-Robot%3F)
