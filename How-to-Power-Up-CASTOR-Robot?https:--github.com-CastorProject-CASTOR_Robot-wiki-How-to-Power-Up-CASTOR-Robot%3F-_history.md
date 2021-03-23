@@ -31,7 +31,7 @@
 * Figure 2 shows all connections
 
 <div align="center">
- <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/LM2596%205v.svg">
+ <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/CASTOR_Power.svg">
  <p>Fig. 2 Power Diagram</p>
 </div>
 
