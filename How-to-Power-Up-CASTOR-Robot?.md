@@ -1,6 +1,10 @@
 To Power up CASTOR please follow the 
 
-<img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/LM2596_5v.svg" width="400" height="400">
+<div align="center">
+ <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/LM2596_5v.svg" width="400" height="400">
+<p> Fig.2 Stiff fabric cutting template</p>
+</div>
+
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power%20CASTOR.svg)
 
