@@ -1,4 +1,4 @@
-![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power_CASTOR.svg)
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power%20CASTOR.svg)
 
 Let's continue with [How to Connect to CASTOR Robot?](https://github.com/CastorProject/CASTOR_Robot/wiki/How-to-Connect-to-CASTOR-Robot%3F)
 
