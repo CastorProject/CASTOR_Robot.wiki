@@ -8,7 +8,7 @@
 | Raspberry Pi 3 Model B+                              |
 | SD Card 64 GB                                        |
 | Opsoro Board                                         |
-| Adafruit Animated Eyes Bonnet                        |
+| Adafruit Snake Eyes Bonnet                           |
 | TFT Screen 240x240 for Adafruit Animated Eyes Bonnet |
 | USB-A to Micro-USB Cable                             |
 | Ethernet LAN Cable                                   |
@@ -35,7 +35,7 @@ For assembly Adafruit Snake Eyes Bonnet with TFT Screens, please follow this [tu
 
 <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/TFTScreens_EyesBonnet.svg" width="400" height="400">
 
-### - Adafruit Animated Eyes Bonnet - Raspberry Pi 2
+### - Adafruit Snake Eyes Bonnet - Raspberry Pi 2
 
 <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/EyesBonnet_RaspberryPi.svg" width="400" height="400">
 
