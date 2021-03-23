@@ -21,7 +21,7 @@ To turn on the robot please follow the instructions below:
 <p>Fig. 1 LM2596 Voltage Adjusment</p>
 </div>
 
-2. Build the distribution board, the board was made in Eagle. Download the schematic and the board [here](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/EpzXpuMsV-lPmwRWWlayTxcBrLNh9qNeBbnwqIMIHUGATA?e=mZ7bMF). You can also follow this [tutorial](https://www.youtube.com/watch?v=f95i88OSWB4) for the soldering of the components.
+2. Build the distribution board, the board was made in Eagle. Download the schematic and the board [here](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/EpzXpuMsV-lPmwRWWlayTxcBrLNh9qNeBbnwqIMIHUGATA?e=mZ7bMF). You can also follow this [tutorial](https://www.youtube.com/watch?v=f95i88OSWB4) for the soldering of the components. On the other hand, solder the **Power Plug Assembly, 2.6mm Dia** using the **Red Black Wire Electric Extend Cord, 20 AWG**
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power_CASTOR.svg)
 
