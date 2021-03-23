@@ -1,3 +1,12 @@
+### Components used in this section:
+| Component                           |
+|-------------------------------------|
+| Dynamixel AX-12W                    |
+| SMPS2 Dynamixel: Power Supply       |
+| U2D2 Dynamixel Programmer           | 
+| Power Supply 12V and >5A            |
+| USB-A to Micro-USB Cable            |
+
 Once you configure the Dynamixel motors, let's continue with copy of the images from the CASTOR robot into the SD cards. The image contains Raspbian Buster, ROS melodic and CASTOR packages compiled.
 
 Download images from [here](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/ElgxDor2JGJDtSjxkdQFaUIB4syOMG5ufegW6Zwb0H9c_g?e=SKbToi).
