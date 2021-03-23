@@ -25,7 +25,7 @@ The following components are required to build a CASTOR robot:
 | USB-A to Micro-USB Cable                               | 2 |
 | Ethernet LAN Cable                                     | 1 |
 | USB Socket Jack Connector Type A Female PCB Mount      | 1 |
-| Terminal Block                                         | 4 |
+| Terminal Block - 2 Pin                                 | 4 |
 | Jumper Wire                                            | 20 |
 | Speaker 4[Ω], 5[W]                                     | 1 | 
 | Red Black Wire Electric Extend Cord, 20 AWG            | - |
