@@ -21,6 +21,7 @@ To turn on the robot please follow the instructions below:
 <p>Fig. 1 LM2596 Voltage Adjusment</p>
 </div>
 
+2. Build the distribution board, the board was made in Eagle software. Download the schematic and the board here
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power_CASTOR.svg)
 
