@@ -26,7 +26,7 @@
 3. Now make the following connections:
 * Connect the **USB-A to Micro-USB Cable** from the Distribution Board to the **Raspberry Pi 3 Model B+** 2
 * Use the **Red Black Wire Electric Extend Cord, 20 AWG** to connect from the output of the Distribution Board to the **Opsoro Board**
-* Use the **Red Black Wire Electric Extend Cord, 20 AWG** and the **Power Plug Assembly, 2.6mm Dia** to connect the Distribution Board to the u2d2
+* Use the **Red Black Wire Electric Extend Cord, 20 AWG** and the **Power Plug Assembly, 2.6mm Dia** to connect the Distribution Board to the **SMPS2 Dynamixel: Power Supply**
 * Finally connect the 12V power supply to the distribution board
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power_CASTOR.svg)
