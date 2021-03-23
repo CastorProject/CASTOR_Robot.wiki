@@ -1,5 +1,19 @@
 Build a CASTOR robot by yourself!
 
+### Components used in this section:
+| Component                           |
+|-------------------------------------|
+| Pneumatic Pistons                   |
+| Bearing DiIn6-DiO16                 |
+| Bearing DiIn5-DiO19                 |
+| PLA Filament                        |
+| TPU Filament                        |
+| Filaflex 2,85mm                     |
+| Advanced Superline Braid Sufix 832  |
+| Dynamixel AX-12W	              | 
+| Servomotor TowerPro MG996R          |
+| Servo Extension Lead Wire Cable     |
+
 CASTOR is a modular robot, a modular structure allows that if one part is damaged, there is no need to replace the entire robot. The structure is made of PLA plastic and piece #30 is made of TPU plastic, printable on 3D printers. The full set of parts is available in the repository [castor-design](https://github.com/CastorProject/castor-design) as StereoLithography (.STL) files. 
 
 The order in which the pieces are printed and joined is as follows:
