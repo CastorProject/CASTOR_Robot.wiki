@@ -1,6 +1,7 @@
 Components used in this section:
 
 | Component                                            |
+| --------------------------------------------------   |
 | Raspberry Pi 3 Model B+                              |
 | LM2596 DC-DC Voltage Regulator Adjustable            |
 | Power Supply 12V and >5A                             |
