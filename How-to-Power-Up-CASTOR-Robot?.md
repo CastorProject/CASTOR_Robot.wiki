@@ -22,6 +22,7 @@ To turn on the robot please follow the instructions below:
 </div>
 
 2. Build the distribution board, the board was made in Eagle software. Download the schematic and the board here
+https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/EpzXpuMsV-lPmwRWWlayTxcBrLNh9qNeBbnwqIMIHUGATA?e=mZ7bMF
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power_CASTOR.svg)
 
