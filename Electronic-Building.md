@@ -1,11 +1,17 @@
 ### Components used in this section:
-| Component                           |
-|-------------------------------------|
-| Dynamixel AX-12W                    |
-| SMPS2 Dynamixel: Power Supply       |
-| U2D2 Dynamixel Programmer           | 
-| Power Supply 12V and >5A            |
-| USB-A to Micro-USB Cable            |
+| Component                                            |
+|------------------------------------------------------|
+| Dynamixel AX-12W                                     |
+| Dynamixel AX/MX 3Pin Bus Hub                         |
+| SMPS2 Dynamixel: Power Supply                        |
+| U2D2 Dynamixel Programmer                            |
+| Raspberry Pi 3 Model B+                              |
+| SD Card 64 GB                                        |
+| Opsoro Board                                         |
+| Adafruit Animated Eyes Bonnet                        |
+| TFT Screen 240x240 for Adafruit Animated Eyes Bonnet |
+| USB-A to Micro-USB Cable                             |
+| Ethernet LAN Cable                                   |
 
 Once you configure the Dynamixel motors, let's continue with copy of the images from the CASTOR robot into the SD cards. The image contains Raspbian Buster, ROS melodic and CASTOR packages compiled.
 
