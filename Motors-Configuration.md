@@ -1,5 +1,14 @@
 Once the structure is built, continue with Dynamixel motor configuration.
 
+### Components used in this section:
+| Component                           |
+|-------------------------------------|
+| Dynamixel AX-12W                    |
+| SMPS2 Dynamixel: Power Supply       |
+| U2D2 Dynamixel Programmer           | 
+| Power Supply 12V and >5A            |
+| USB-A to Micro-USB Cable            |
+
 ## Dynamixel Motors Configuration
 1. With Dynamixel Wizard [software](https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_wizard2/) change the baud rate to 1'000.000 and the motor's ids as follows:
 * Neck motor ID: 1 
