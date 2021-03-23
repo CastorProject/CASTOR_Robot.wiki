@@ -1,6 +1,6 @@
 To Power up CASTOR please follow the 
 
-<img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/LM2596_5v.svg" width="800" height="800">)
+<img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/LM2596_5v.svg" width="400" height="400">)
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power%20CASTOR.svg)
 
