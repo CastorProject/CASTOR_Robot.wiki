@@ -31,8 +31,8 @@
 * Figure 2 shows all connections
 
 <div align="center">
-![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power_CASTOR.svg)
-<p>Fig. 2 Power Diagram</p>
+ <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/LM2596%205v.svg">
+ <p>Fig. 2 Power Diagram</p>
 </div>
 
 Let's continue with [How to Connect to CASTOR Robot?](https://github.com/CastorProject/CASTOR_Robot/wiki/How-to-Connect-to-CASTOR-Robot%3F)
