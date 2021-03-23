@@ -17,12 +17,12 @@ To turn on the robot please follow the instructions below:
  1. Connect the LM2596 board and set it to regulate to a voltage of 5 volts
 
 <div align="center">
- <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/LM2596_5v.svg" width="400" height="200">
+ <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/LM2596%205v.svg" width="400" height="200">
 <p>Fig. 1 LM2596 Voltage Adjusment</p>
 </div>
 
 
-![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power%20CASTOR.svg)
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power_CASTOR.svg)
 
 Let's continue with [How to Connect to CASTOR Robot?](https://github.com/CastorProject/CASTOR_Robot/wiki/How-to-Connect-to-CASTOR-Robot%3F)
 
