@@ -1,4 +1,16 @@
-To Power up CASTOR please follow the 
+Components used in this section:
+
+| Component                                            |
+| Raspberry Pi 3 Model B+                              |
+| LM2596 DC-DC Voltage Regulator Adjustable            |
+| Power Supply 12V and >5A                             |
+| Opsoro Board                                         |
+| SMPS2 Dynamixel: Power Supply                        |
+| Terminal Block - 1 Level - 2 Positions Per Level     |
+| Power Plug Assembly, 2.6mm Dia                       |
+| USB Socket Jack Connector Type A Female PCB Mount    |
+| USB-A to Micro-USB Cable                             |
+| Red Black Wire Electric Extend Cord, 20 AWG          |
 
 <div align="center">
  <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/LM2596_5v.svg" width="400" height="200">
