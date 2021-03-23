@@ -13,6 +13,9 @@ Components used in this section:
 | USB-A to Micro-USB Cable                             |
 | Red Black Wire Electric Extend Cord, 20 AWG          |
 
+To turn on the robot please follow the instructions below:
+ 1. Connect the LM2596 board and set it to regulate to a voltage of 5 volts
+
 <div align="center">
  <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/LM2596_5v.svg" width="400" height="200">
 <p>Fig. 1 LM2596 Voltage Adjusment</p>
