@@ -18,7 +18,7 @@
 
 <div align="center">
  <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/LM2596%205v.svg" width="400" height="200">
-<p>Fig. 1 LM2596 Voltage Adjusment</p>
+ <p>Fig. 1 LM2596 Voltage Adjusment</p>
 </div>
 
 2. Build the **Distribution Board**, the board was made in Eagle. Download the schematic and the board [here](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/EpzXpuMsV-lPmwRWWlayTxcBrLNh9qNeBbnwqIMIHUGATA?e=mZ7bMF). You can also follow this [tutorial](https://www.youtube.com/watch?v=f95i88OSWB4) for the soldering of the components. On the other hand, solder the **Power Plug Assembly, 2.6mm Dia** using the **Red Black Wire Electric Extend Cord, 20 AWG**
@@ -28,8 +28,12 @@
 * Use the **Red Black Wire Electric Extend Cord, 20 AWG** to connect from the output of the **Distribution Board** to the **Opsoro Board**
 * Use the **Red Black Wire Electric Extend Cord, 20 AWG** and the **Power Plug Assembly, 2.6mm Dia** to connect the D**istribution Board** to the **SMPS2 Dynamixel: Power Supply**
 * Finally connect the 12V power supply to the **Distribution Board**
+* Figure 2 shows all connections
 
+<div align="center">
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power_CASTOR.svg)
+<p>Fig. 2 Power Diagram</p>
+</div>
 
 Let's continue with [How to Connect to CASTOR Robot?](https://github.com/CastorProject/CASTOR_Robot/wiki/How-to-Connect-to-CASTOR-Robot%3F)
 
