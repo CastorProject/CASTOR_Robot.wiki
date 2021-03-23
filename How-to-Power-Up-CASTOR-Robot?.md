@@ -1,3 +1,7 @@
+To Power up CASTOR please follow the 
+
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/LM2596_5v.svg)
+
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power%20CASTOR.svg)
 
 Let's continue with [How to Connect to CASTOR Robot?](https://github.com/CastorProject/CASTOR_Robot/wiki/How-to-Connect-to-CASTOR-Robot%3F)
