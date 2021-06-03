@@ -3,7 +3,7 @@
 |-------------------------------------|
 | Pneumatic Pistons                   |
 | Bearing DiIn6-DiO16                 |
-| Bearing DiIn5-DiO19                 |
+| Bearing DiIn10-DiO19                 |
 | PLA Filament                        |
 | TPU Filament                        |
 | Filaflex 2,85mm                     |
