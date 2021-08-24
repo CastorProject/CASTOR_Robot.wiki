@@ -1,7 +1,7 @@
 The following components are required to build a CASTOR robot:
 
-| Component                                              | Quantity |
-| -----------                                            |  ------------        
+| Component | Quantity | Link | 
+| - | - | - |
 
 Now, let's get [Build](https://github.com/CastorProject/CASTOR_Robot/wiki/Structure-Building) the structure.
 
