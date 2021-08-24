@@ -1,8 +1,26 @@
 Robot Skin
 
-### Components
+## Components
 
+### 1
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Part_1.svg)
+### 2
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Part_2.svg)
+### 3
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Part_3.svg)
+### 4
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Part_4.svg)
+### 5
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Part_5.svg)
+### 6
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Part_6.svg)
+### 7
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Part_7.svg)
+### 8
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Part_8.svg)
+### 9
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Part_9.svg)
+
 
 
 ## License
