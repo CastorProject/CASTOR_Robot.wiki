@@ -2,7 +2,7 @@ Robot Skin
 
 ### Components
 
-![a](https://github.com/CastorProject/CASTOR_Robot/tree/master/Robot_Skin_Images/Part_1.svg)
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Part_1.svg)
 
 
 ## License
