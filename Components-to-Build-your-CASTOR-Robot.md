@@ -18,7 +18,7 @@ The following components are required to build a CASTOR robot:
 | Servo Extension Lead Wire Cable | 5 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1)
 | Raspberry Pi 3 Model B+ | 2 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1)
 | SD Card 64 GB	| 2 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1)
-| Opsoro Board | 1 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1)
+| Opsoro Board | 1 | -
 | LM2596 DC-DC Voltage Regulator Adjustable | 1 |[Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1)
 | Power Supply 12V and >5A | 1 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1)
 | Adafruit Animated Eyes Bonnet for Raspberry Pi Pack | 1 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1)
