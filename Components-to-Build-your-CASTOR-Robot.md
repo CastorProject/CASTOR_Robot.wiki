@@ -7,17 +7,17 @@ The following components are required to build a CASTOR robot:
 | Bearing DiIn10-DiO19 | 12 | [Link](https://www.amazon.com/uxcell-6800-2RS-Bearing-1180800-Bearings/dp/B07FW8P57M) |
 | PLA Filament | - | [Link](https://www.amazon.com/Filament-TECBEARS-Printing-Dimensional-No-Tangle/dp/B0817W1CLN) |
 | TPU Filament | - | [Link](https://www.amazon.com/Overture-Filament-Flexible-Consumables-Dimensional/dp/B07VDP2S3P) |
-| Filaflex 2,85mm | - | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) |
-| Advanced Superline Braid Sufix 832 | - | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) |
-| Dynamixel AX-12A | 5 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) |
-| Dynamixel MX-106T | 2 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) |
-| Dynamixel AX/MX 3Pin Bus Hub | 1 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) |
-| SMPS2 Dynamixel: Power Supply | 1 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) |
-| U2D2 Dynamixel Programmer | 1 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) |
-| Servomotor TowerPro MG996R | 5 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) |
+| Filaflex 2,85mm | - | - |
+| Advanced Superline Braid Sufix 832 | - | [Link](https://www.amazon.com/Sufix-Braid-Line-Lo-Vis-Green/dp/B00YNQX5S6) |
+| Dynamixel AX-12A | 5 | [Link](https://www.robotis.us/dynamixel-ax-12a/) |
+| Dynamixel MX-106T | 2 | [Link](https://www.robotis.us/dynamixel-mx-106t/) |
+| Dynamixel AX/MX 3Pin Bus Hub | 1 | [Link](https://www.robotis.us/3p-extension-pcb/) |
+| SMPS2 Dynamixel: Power Supply | 1 | [Link](https://www.robotis.us/smps2dynamixel/) |
+| U2D2 Dynamixel Programmer | 1 | [Link](https://www.robotis.us/u2d2/) |
+| Servomotor TowerPro MG996R | 5 | [Link](https://www.digikey.com/en/products/detail/terasic-inc/FXX-3037-TOP/7044113?s=N4IgjCBcoLQBxVAYygMwIYBsDOBTANCAPZQDaIA7BRALoC%2BdhATGSAGIAaHMAzAAw8KMACoB5AAoh6QA) |
 | Servo Extension Lead Wire Cable | 5 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) |
 | Raspberry Pi 3 Model B+ | 2 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) |
-| SD Card 64 GB	| 2 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) |
+| SD Card 64 GB	| 2 | - |
 | Opsoro Board | 1 | - |
 | LM2596 DC-DC Voltage Regulator Adjustable | 1 |[Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) |
 | Power Supply 12V and >5A | 1 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) |
