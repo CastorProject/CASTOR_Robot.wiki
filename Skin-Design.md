@@ -19,7 +19,7 @@
 ### 8
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Part_8.svg)
 ### 9
-![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Part_9.svg)
+<img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Part_9.svg" width="400" height="400">
 
 
 
