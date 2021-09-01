@@ -1,18 +1,3 @@
-### Components used in this section:
-
-| Component                                            |
-| --------------------------------------------------   |
-| Raspberry Pi 3 Model B+                              |
-| LM2596 DC-DC Voltage Regulator Adjustable            |
-| Power Supply 12V and >5A                             |
-| Opsoro Board                                         |
-| SMPS2 Dynamixel: Power Supply                        |
-| Terminal Block - 1 Level - 2 Positions Per Level     |
-| Power Plug Assembly, 2.6mm Dia                       |
-| USB Socket Jack Connector Type A Female PCB Mount    |
-| USB-A to Micro-USB Cable                             |
-| Red Black Wire Electric Extend Cord, 20 AWG          |
-
 ### To turn on the robot please follow the instructions below:
  1. Connect the LM2596 board and set it to regulate to a voltage of 5 volts, see Figure 1.
 
