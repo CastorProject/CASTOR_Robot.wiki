@@ -2,7 +2,7 @@ The following components are required to build a CASTOR robot:
 
 | Component | Quantity | Link |
 | - | - | - |
-| Pneumatic Pistons | 2 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) |
+| Pneumatic Pistons 60N | 2 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) |
 | Bearing DiIn6-DiO16 | 4 | [Link](https://www.amazon.com/uxcell-R1660ZZ-Groove-Bearings-Shielded/dp/B082PVJJTR) |
 | Bearing DiIn10-DiO19 | 12 | [Link](https://www.amazon.com/uxcell-6800-2RS-Bearing-1180800-Bearings/dp/B07FW8P57M) |
 | PLA Filament | - | [Link](https://www.amazon.com/Filament-TECBEARS-Printing-Dimensional-No-Tangle/dp/B0817W1CLN) |
