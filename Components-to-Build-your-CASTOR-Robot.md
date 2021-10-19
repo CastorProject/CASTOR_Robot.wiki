@@ -31,7 +31,7 @@ The following components are required to build a CASTOR robot:
 | Jumper Wire F/M | - | [Link](https://www.digikey.com/en/products/detail/sparkfun-electronics/PRT-12794/5993859) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Jumper%20Wire%20F_M.jpg) |
 | Jumper Wire M/M | - | [Link](https://www.digikey.com/en/products/detail/sparkfun-electronics/PRT-12795/5993860) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Jumper%20Wire%20M_M.jpg) |
 | Jumper Wire F/F | - | [Link](https://www.digikey.com/en/products/detail/sparkfun-electronics/PRT-12796/5993861) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Jumper%20Wire%20F_F.jpg) |
-| Speaker 4[Ω], 5[W] | 1 | [Link](https://www.digikey.com/en/products/detail/visaton-gmbh-co-kg/FR-8-TA-4-OHM/10650302) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Speaker%204%5B%CE%A9%5D%2C%205%5BW%5D.jpg) |
+| Speaker 4[Ω], 5[W] | 1 | [Link](https://www.digikey.com/en/products/detail/visaton-gmbh-co-kg/FR-8-TA-4-OHM/10650302) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Speaker.jpg) |
 | Red Black Wire Electric Extend Cord, 18 AWG | - | [Link](https://www.digikey.com/es/products/detail/dfrobot/FIT0585/9559254) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Red%20Black%20Wire%20Electric%20Extend%20Cord%2C%2018%20AWG.jpg) |
 | Conductive Sheet (Velostat)| - | [Link](https://www.digikey.com/es/products/detail/adafruit-industries-llc/1361/7241456?s=N4IgTCBcDaIG4FMA2B7AzgFwIYZAXQF8g) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Conductive%20Sheet%20(Velostat).jpg) |
 | PVC Hose | - | [Link](https://www.amazon.com/Dust-Collection-Hose-Diameter-Length/dp/B086JBDP4M) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/PVC%20Hose.jpg) |
@@ -41,7 +41,7 @@ The following components are required to build a CASTOR robot:
 | Stretch Fabric - M. Navy Color | - | [Link](https://www.amazon.com/FabricLA-Turkish-Cotton-Spandex-Stretch/dp/B086BPCCHZ) | ![a]
 (https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Stretch%20Fabric%20-%20M.%20Navy%20Color.jpg) |
 | Polyethylene Foam 0.5'' | - | [Link](https://www.amazon.com/Case-Club-Closed-Military-Pistol/dp/B07YGVY96Q) | ![a]
-(https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Polyethylene%20Foam%200.5''.jpg) |
+(https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Polyethylene%20Foam.jpg) |
 | Foam | - | [Link](https://www.amazon.com/AK-Trading-Upholstery-Foam-Cushion-Replacement/dp/B078SHGLVH) | ![a]
 (https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Foam.jpg) |
 | Zipper | 1 | [Link](https://www.amazon.com/Seeking-ROAM-Invisible-Zippers-Pieces/dp/B07V6MYBVZ) | ![a]
