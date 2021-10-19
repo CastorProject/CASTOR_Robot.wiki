@@ -38,7 +38,7 @@ The following components are required to build a CASTOR robot:
 | Leather - Metallic Color | - | [Link](https://www.amazon.com/Meneng-Earrings-Ornaments-Metallic-Handmade/dp/B07S1BF4PQ) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Leather%20-%20Metallic%20Color.jpg) |
 | Leather - Green Color | - | [Link](https://www.amazon.com/Double-Leather-Earrings-Different-Projects/dp/B08MBRNRDC) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Leather%20-%20Green%20Color.jpg) |
 | Leather - Beige Color | - | [Link](https://www.amazon.com/Wento-Furniture-Reupholster-Cushiones-Upholstery/dp/B089Q35B8K) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Leather%20-%20Beige%20Color.jpg) |
-
+| Stretch Fabric - M. Navy Color | - | [Link](https://www.amazon.com/FabricLA-Turkish-Cotton-Spandex-Stretch/dp/B086BPCCHZ) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Stretch%20Fabric%20-%20M.%20Navy%20Color.jpg) |
 
 Now, let's get [Build](https://github.com/CastorProject/CASTOR_Robot/wiki/Structure-Building) the structure.
 
