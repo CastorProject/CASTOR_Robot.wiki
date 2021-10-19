@@ -14,7 +14,7 @@ The following components are required to build a CASTOR robot:
 | Dynamixel AX/MX 3Pin Bus Hub | 1 | [Link](https://www.robotis.us/3p-extension-pcb/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Dynamixel%20AX_MX%203Pin%20Bus%20Hub.jpg) |
 | SMPS2 Dynamixel: Power Supply | 1 | [Link](https://www.robotis.us/smps2dynamixel/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/SMPS2%20Dynamixel_%20Power%20Supply.jpg) |
 | U2D2 Dynamixel Programmer | 1 | [Link](https://www.robotis.us/u2d2/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/U2D2%20Dynamixel%20Programmer.jpg) |
-
+| Servomotor TowerPro MG996R | 5 | [Link](https://www.digikey.com/en/products/detail/terasic-inc/FXX-3037-TOP/7044113?s=N4IgjCBcoLQBxVAYygMwIYBsDOBTANCAPZQDaIA7BRALoC%2BdhATGSAGIAaHMAzAAw8KMACoB5AAoh6QA) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Servomotor%20TowerPro%20MG996R.jpg) |
 
 Now, let's get [Build](https://github.com/CastorProject/CASTOR_Robot/wiki/Structure-Building) the structure.
 
