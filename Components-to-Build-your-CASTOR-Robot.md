@@ -17,7 +17,7 @@ The following components are required to build a CASTOR robot:
 | Servomotor TowerPro MG996R | 5 | [Link](https://www.digikey.com/en/products/detail/terasic-inc/FXX-3037-TOP/7044113?s=N4IgjCBcoLQBxVAYygMwIYBsDOBTANCAPZQDaIA7BRALoC%2BdhATGSAGIAaHMAzAAw8KMACoB5AAoh6QA) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Servomotor%20TowerPro%20MG996R.jpg) |
 | Servo Extension Lead Wire Cable | 5 | [Link](https://www.digikey.com/en/products/detail/dfrobot/FIT0033/7597074) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Servo%20Extension%20Lead%20Wire%20Cable.jpg) |
 | Raspberry Pi 3 Model B+ | 2 | [Link](https://www.digikey.com/en/products/detail/raspberry-pi/RASPBERRY-PI-3-MODEL-B/8571724) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Raspberry%20Pi%203%20Model%20B%2B.jpg) |
-| SD Card 64 GB	| 2 | - | - |
+| SD Card 64 GB	| 2 | [Link](https://www.digikey.com/en/products/detail/raspberry-pi/RASPBERRY-PI-3-MODEL-B/8571724) | - |
 | Opsoro Board | 1 | - | - |
 | LM2596 DC-DC Voltage Regulator Adjustable | 1 |[Link](https://www.digikey.com/en/products/detail/dfrobot/DFR0379/7087190?s=N4IgTCBcDaICIDEBKAGAzAdgJwgLoF8g) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/LM2596%20DC-DC%20Voltage%20Regulator%20Adjustable.jpg) |
 | Power Supply 12V and >5A | 1 | [Link](https://www.digikey.com/en/products/detail/delta-electronics/ADT-060A12AA-B-A/10312997) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Power%20Supply%2012V%205A.jpg) |
@@ -36,6 +36,22 @@ The following components are required to build a CASTOR robot:
 | Conductive Sheet (Velostat)| - | [Link](https://www.digikey.com/es/products/detail/adafruit-industries-llc/1361/7241456?s=N4IgTCBcDaIG4FMA2B7AzgFwIYZAXQF8g) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Conductive%20Sheet%20(Velostat).jpg) |
 | PVC Hose | - | [Link](https://www.amazon.com/Dust-Collection-Hose-Diameter-Length/dp/B086JBDP4M) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/PVC%20Hose.jpg) |
 | Leather - Metallic Color | - | [Link](https://www.amazon.com/Meneng-Earrings-Ornaments-Metallic-Handmade/dp/B07S1BF4PQ) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Leather%20-%20Metallic%20Color.jpg) |
+| Leather - Green Color | - | [Link](https://www.amazon.com/Double-Leather-Earrings-Different-Projects/dp/B08MBRNRDC) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Leather%20-%20Green%20Color.jpg) |
+| Leather - Beige Color | - | [Link](https://www.amazon.com/Wento-Furniture-Reupholster-Cushiones-Upholstery/dp/B089Q35B8K) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Leather%20-%20Beige%20Color.jpg) |
+| Stretch Fabric - M. Navy Color | - | [Link](https://www.amazon.com/FabricLA-Turkish-Cotton-Spandex-Stretch/dp/B086BPCCHZ) | ![a]
+(https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Stretch%20Fabric%20-%20M.%20Navy%20Color.jpg) |
+| Polyethylene Foam 0.5'' | - | [Link](https://www.amazon.com/Case-Club-Closed-Military-Pistol/dp/B07YGVY96Q) | ![a]
+(https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Polyethylene%20Foam%200.5''.jpg) |
+| Foam | - | [Link](https://www.amazon.com/AK-Trading-Upholstery-Foam-Cushion-Replacement/dp/B078SHGLVH) | ![a]
+(https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Foam.jpg) |
+| Zipper | 1 | [Link](https://www.amazon.com/Seeking-ROAM-Invisible-Zippers-Pieces/dp/B07V6MYBVZ) | ![a]
+(https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Zipper.jpg) |
+| Aluminium Rod 1/4 '' | 4 | [Link](https://www.amazon.com/Glarks-Aluminum-Straight-Helicopter-Airplane/dp/B07KJ71T13) | ![a]
+(https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Aluminium%20Rod.jpg) |
+| Plastic Folder | 1 | [Link](https://www.amazon.com/JAM-Laminated-Pocket-Glossy-Folders/dp/B00W2HXTD4) | ![a]
+(https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Plastic%20Folder.jpg) |
+| Aluminum Round Straight Tubing 1'' | 2 | [Link](https://www.amazon.com/HPS-AST-100-Seamless-Aluminum-Thickness/dp/B014GXM3AG) | ![a]
+(https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Aluminum%20Round%20Straight%20Tubing.jpg) |
 
 
 Now, let's get [Build](https://github.com/CastorProject/CASTOR_Robot/wiki/Structure-Building) the structure.
