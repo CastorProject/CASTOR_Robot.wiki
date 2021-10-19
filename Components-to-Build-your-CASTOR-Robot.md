@@ -15,6 +15,8 @@ The following components are required to build a CASTOR robot:
 | SMPS2 Dynamixel: Power Supply | 1 | [Link](https://www.robotis.us/smps2dynamixel/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/SMPS2%20Dynamixel_%20Power%20Supply.jpg) |
 | U2D2 Dynamixel Programmer | 1 | [Link](https://www.robotis.us/u2d2/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/U2D2%20Dynamixel%20Programmer.jpg) |
 | Servomotor TowerPro MG996R | 5 | [Link](https://www.digikey.com/en/products/detail/terasic-inc/FXX-3037-TOP/7044113?s=N4IgjCBcoLQBxVAYygMwIYBsDOBTANCAPZQDaIA7BRALoC%2BdhATGSAGIAaHMAzAAw8KMACoB5AAoh6QA) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Servomotor%20TowerPro%20MG996R.jpg) |
+| Servo Extension Lead Wire Cable | 5 | [Link](https://www.digikey.com/en/products/detail/dfrobot/FIT0033/7597074) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Servo%20Extension%20Lead%20Wire%20Cable.jpg) |
+| Raspberry Pi 3 Model B+ | 2 | [Link](https://www.digikey.com/en/products/detail/raspberry-pi/RASPBERRY-PI-3-MODEL-B/8571724) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Raspberry%20Pi%203%20Model%20B%2B.jpg) |
 
 Now, let's get [Build](https://github.com/CastorProject/CASTOR_Robot/wiki/Structure-Building) the structure.
 
