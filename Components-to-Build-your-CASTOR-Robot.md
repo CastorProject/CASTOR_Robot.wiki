@@ -10,7 +10,7 @@ The following components are required to build a CASTOR robot:
 | Filaflex 2,85mm | - | - | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Filaflex%202%2C85mm.jpg) |
 | Advanced Superline Braid Sufix 832 | - | [Link](https://www.amazon.com/Sufix-Braid-Line-Lo-Vis-Green/dp/B00YNQX5S6) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Advanced%20Superline%20Braid%20Sufix%20832.jpg) |
 | Dynamixel AX-12A | 5 | [Link](https://www.robotis.us/dynamixel-ax-12a/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Dynamixel%20AX-12A.jpg) |
-| Dynamixel MX-106T | 2 | [Link](https://www.robotis.us/dynamixel-mx-106t/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Dynamixel%20MX-106T.jpg) |
+| Dynamixel MX-106T | 2 | [Link](https://www.robotis.us/dynamixel-mx-106t/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Dynamixel%20MX-106.jpg) |
 
 Now, let's get [Build](https://github.com/CastorProject/CASTOR_Robot/wiki/Structure-Building) the structure.
 
