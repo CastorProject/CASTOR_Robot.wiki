@@ -34,6 +34,8 @@ The following components are required to build a CASTOR robot:
 | Speaker 4[Ω], 5[W] | 1 | [Link](https://www.digikey.com/en/products/detail/visaton-gmbh-co-kg/FR-8-TA-4-OHM/10650302) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Speaker%204%5B%CE%A9%5D%2C%205%5BW%5D.jpg) |
 | Red Black Wire Electric Extend Cord, 18 AWG | - | [Link](https://www.digikey.com/es/products/detail/dfrobot/FIT0585/9559254) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Red%20Black%20Wire%20Electric%20Extend%20Cord%2C%2018%20AWG.jpg) |
 | Conductive Sheet (Velostat)| - | [Link](https://www.digikey.com/es/products/detail/adafruit-industries-llc/1361/7241456?s=N4IgTCBcDaIG4FMA2B7AzgFwIYZAXQF8g) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Conductive%20Sheet%20(Velostat).jpg) |
+| PVC Hose | - | [Link](https://www.digikey.com/es/products/detail/adafruit-industries-llc/1361/7241456?s=N4IgTCBcDaIG4FMA2B7AzgFwIYZAXQF8g) | ![a](https://www.amazon.com/Dust-Collection-Hose-Diameter-Length/dp/B086JBDP4M) |
+| Leather - Metallic Color | - | [Link](https://www.digikey.com/es/products/detail/adafruit-industries-llc/1361/7241456?s=N4IgTCBcDaIG4FMA2B7AzgFwIYZAXQF8g) | ![a](https://www.amazon.com/Meneng-Earrings-Ornaments-Metallic-Handmade/dp/B07S1BF4PQ) |
 
 
 Now, let's get [Build](https://github.com/CastorProject/CASTOR_Robot/wiki/Structure-Building) the structure.
