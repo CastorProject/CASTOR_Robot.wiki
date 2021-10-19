@@ -6,7 +6,7 @@ _Note: Links and images are references._
 | - | - | - | - |
 | Pneumatic Pistons 60N | 2 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Pneumatic%20Pistons%2060N.jpg) |
 | Bearing DiIn6-DiO16 | 4 | [Link](https://www.amazon.com/uxcell-R1660ZZ-Groove-Bearings-Shielded/dp/B082PVJJTR) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Bearing%20DiIn6-DiO16.jpg) | 
-| Bearing DiIn10-DiO19 | 12 | [Link](https://www.amazon.com/uxcell-6800-2RS-Bearing-1180800-Bearings/dp/B07FW8P57M) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Bearing%20DiIn10-DiO19.jpg) |
+| Bearing DiIn10-DiO19 | 16 | [Link](https://www.amazon.com/uxcell-6800-2RS-Bearing-1180800-Bearings/dp/B07FW8P57M) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Bearing%20DiIn10-DiO19.jpg) |
 | PLA Filament | - | [Link](https://www.amazon.com/Filament-TECBEARS-Printing-Dimensional-No-Tangle/dp/B0817W1CLN) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/PLA%20Filament.jpg) |
 | TPU Filament | - | [Link](https://www.amazon.com/Overture-Filament-Flexible-Consumables-Dimensional/dp/B07VDP2S3P) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/TPU%20Filament.jpg) |
 | Filaflex 2,85mm | - | - | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Filaflex%202%2C85mm.jpg) |
