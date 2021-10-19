@@ -36,7 +36,7 @@ The following components are required to build a CASTOR robot:
 | Conductive Sheet (Velostat)| - | [Link](https://www.digikey.com/es/products/detail/adafruit-industries-llc/1361/7241456?s=N4IgTCBcDaIG4FMA2B7AzgFwIYZAXQF8g) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Conductive%20Sheet%20(Velostat).jpg) |
 | PVC Hose | - | [Link](https://www.amazon.com/Dust-Collection-Hose-Diameter-Length/dp/B086JBDP4M) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/PVC%20Hose.jpg) |
 | Leather - Metallic Color | - | [Link](https://www.amazon.com/Meneng-Earrings-Ornaments-Metallic-Handmade/dp/B07S1BF4PQ) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Leather%20-%20Metallic%20Color.jpg) |
-
+| Leather - Green Color | - | [Link](https://www.amazon.com/Double-Leather-Earrings-Different-Projects/dp/B08MBRNRDC) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Leather%20-%20Green%20Color.jpg) |
 
 
 Now, let's get [Build](https://github.com/CastorProject/CASTOR_Robot/wiki/Structure-Building) the structure.
