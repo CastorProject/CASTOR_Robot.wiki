@@ -2,7 +2,7 @@ The following components are required to build a CASTOR robot:
 
 | Component | Quantity | Link | Image |
 | - | - | - | - |
-| Pneumatic Pistons 60N | 2 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) | <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Pneumatic%20Pistons%2060N.jpg" width="400" height="400"> |
+| Pneumatic Pistons 60N | 2 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Pneumatic%20Pistons%2060N.jpg) |
 
 | Bearing DiIn6-DiO16 | 4 | [Link](https://www.amazon.com/uxcell-R1660ZZ-Groove-Bearings-Shielded/dp/B082PVJJTR) |
 
