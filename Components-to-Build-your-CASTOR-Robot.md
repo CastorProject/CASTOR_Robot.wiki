@@ -1,5 +1,7 @@
 The following components are required to build a CASTOR robot:
 
+_Note: Links and images are references._
+
 | Component | Quantity | Link | Image |
 | - | - | - | - |
 | Pneumatic Pistons 60N | 2 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Pneumatic%20Pistons%2060N.jpg) |
