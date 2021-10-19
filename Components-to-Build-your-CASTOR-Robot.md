@@ -6,8 +6,8 @@ The following components are required to build a CASTOR robot:
 | Bearing DiIn6-DiO16 | 4 | [Link](https://www.amazon.com/uxcell-R1660ZZ-Groove-Bearings-Shielded/dp/B082PVJJTR) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Bearing%20DiIn6-DiO16.jpg) | 
 | Bearing DiIn10-DiO19 | 12 | [Link](https://www.amazon.com/uxcell-6800-2RS-Bearing-1180800-Bearings/dp/B07FW8P57M) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Bearing%20DiIn10-DiO19.jpg) |
 | PLA Filament | - | [Link](https://www.amazon.com/Filament-TECBEARS-Printing-Dimensional-No-Tangle/dp/B0817W1CLN) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/PLA%20Filament.jpg) |
-
-
+| TPU Filament | - | [Link](https://www.amazon.com/Overture-Filament-Flexible-Consumables-Dimensional/dp/B07VDP2S3P) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/TPU%20Filament.jpg) |
+| Filaflex 2,85mm | - | - | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Filaflex%202%2C85mm.jpg) |
 
 Now, let's get [Build](https://github.com/CastorProject/CASTOR_Robot/wiki/Structure-Building) the structure.
 
