@@ -42,7 +42,7 @@ The following components are required to build a CASTOR robot:
 | Polyethylene Foam 0.5'' | - | [Link](https://www.amazon.com/Case-Club-Closed-Military-Pistol/dp/B07YGVY96Q) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Polyethylene%20Foam.jpg) |
 | Foam | - | [Link](https://www.amazon.com/AK-Trading-Upholstery-Foam-Cushion-Replacement/dp/B078SHGLVH) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Foam.jpg) |
 | Zipper | 1 | [Link](https://www.amazon.com/Seeking-ROAM-Invisible-Zippers-Pieces/dp/B07V6MYBVZ) | <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Zipper.jpg" width=15% height=15%>
-| Aluminium Rod 1/4 '' | 4 | [Link](https://www.amazon.com/Glarks-Aluminum-Straight-Helicopter-Airplane/dp/B07KJ71T13) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Aluminium%20Rod.jpg) |
+| Aluminium Rod 1/4 '' | 4 | [Link](https://www.amazon.com/Glarks-Aluminum-Straight-Helicopter-Airplane/dp/B07KJ71T13) | src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Aluminium%20Rod.jpg" width=30% height=30%> |
 | Plastic Folder | 1 | [Link](https://www.amazon.com/JAM-Laminated-Pocket-Glossy-Folders/dp/B00W2HXTD4) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Plastic%20Folder.jpg) |
 | Aluminum Round Straight Tubing 1'' | 2 | [Link](https://www.amazon.com/HPS-AST-100-Seamless-Aluminum-Thickness/dp/B014GXM3AG) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Aluminum%20Round%20Straight%20Tubing.jpg) |
 
