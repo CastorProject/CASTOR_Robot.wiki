@@ -1,4 +1,24 @@
 # Robot Skin
+
+| Seewing Pattern | Components | Quantity |
+| 1 | Leather - Green Color | 1 |
+| 2 | Leather - Green Color | 1 |
+| 3 | Leather - Metallic Color | 1 |
+| 4 | Leather - Metallic Color | 1 |
+| 5 | Leather - Metallic Color | 2 |
+| 6 | Leather - Metallic Color | 2 |
+| 14 | Stretch Fabric - M. Navy Color | 2 |
+| 15 | Leather - Beige Color | 4 |
+| 18 | Leather - Metallic Color | 1 |
+| 19 | Leather - Metallic Color | 1 |
+| 20 | Leather - Metallic Color | 1 |
+| 21 | Leather - Metallic Color | 1 |
+| 22 | Leather - Metallic Color | 1 |
+| 23 | - | 2 |
+
+
+
+
 ## How to dress CASTOR?
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Guide_Robot.svg)
 
