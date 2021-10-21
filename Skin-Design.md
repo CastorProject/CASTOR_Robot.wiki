@@ -4,10 +4,17 @@
 | - | - | - |
 | 1 | Leather - Green Color | 1 |
 | 2 | Leather - Green Color | 1 |
-| 3 | > Leather - Metallic Color | 1 |
+| 3 | Leather - Metallic Color | 1 |
 | 4 | Leather - Metallic Color | 1 |
 | 5 | Leather - Metallic Color | 2 |
 | 6 | Leather - Metallic Color | 2 |
+| 7 | Leather - Metallic Color | 1 |
+| 8 | Leather - Metallic Color | 2 |
+| 9 | Leather - Metallic Color | 3 |
+| 10 | Leather - Metallic Color | 1 |
+| 11 | Stretch Fabric - M. Navy Color | 2 |
+| 12 | Leather - Metallic Color | 1 |
+| 13 | Stretch Fabric - M. Navy Color | 1 |
 | 14 | Stretch Fabric - M. Navy Color | 2 |
 | 15 | Leather - Beige Color | 4 |
 | 16 | Leather - Metallic Color | 1 |
