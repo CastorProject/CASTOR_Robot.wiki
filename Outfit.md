@@ -1,6 +1,6 @@
 This section contains instructions for making the CASTOR robot's outfit.
 
-Below is a link to the sewing patterns in real size ([**Link**](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/EmJ71Tqpi8xDhDWdsFavmu8B56pyEHeKwvCxt_nE-7Ohow?e=Hampal)). These are numbered from 1 to 24. Also, in the following link you will find some guides that will help in the design of the outfit ([**Link**](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/EuNSVR_e-FZNpij43b0I8ncB5Y7bEIudyA0vZ2mzOZT7_g?e=tfA0lN)). On the other hand, next you will find a table that contains the number of the sewing pattern, the required component, and the quantity of patterns
+Below is a link to the sewing patterns in real size ([**Link**](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/EmJ71Tqpi8xDhDWdsFavmu8B56pyEHeKwvCxt_nE-7Ohow?e=Hampal)). These are numbered from 1 to 25. Also, in the following link you will find some guides that will help in the design of the outfit ([**Link**](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/EuNSVR_e-FZNpij43b0I8ncB5Y7bEIudyA0vZ2mzOZT7_g?e=tfA0lN)). On the other hand, next you will find a table that contains the number of the sewing pattern, the required component, and the quantity of patterns
 
 | Sewing Pattern | Components | Quantity |
 | - | - | - |
