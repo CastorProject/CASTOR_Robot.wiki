@@ -24,7 +24,7 @@
 | 20 | Leather - Metallic Color | 1 |
 | 21 | Leather - Metallic Color | 1 |
 | 22 | Leather - Metallic Color | 1 |
-| 23 | - | 2 |
+| 23 | Leather - Black Color | 2 |
 | 24 | Polyethylene Foam 0.5'' | 1 |
 | 25 | Polyethylene Foam 0.5'' | 1 |
 
