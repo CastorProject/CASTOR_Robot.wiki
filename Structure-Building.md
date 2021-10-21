@@ -8,6 +8,8 @@ The order in which the pieces are joined is as follows:
 
 Tendons are placed around the slewing bearings in the arms to increase their stiffness. These tendons are made of Filaflex 2.85 mm filament and Sufix 832  twinned around it.
 
+In the following link you will find some videos that can help in the assembly of the structure of the CASTOR robot []
+
 The following are gifs that explain the assembly of each of the parts:
 
 **Base**:
