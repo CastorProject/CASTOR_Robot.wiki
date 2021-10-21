@@ -31,7 +31,8 @@ Below is a link to the sewing patterns in real size ([**Link**](https://pruebaco
 | 25 | Polyethylene Foam 0.5'' |
 
 ## Example
-
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Example1.svg)
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Example2.svg)
 
 ## How to dress CASTOR?
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Guide_Robot.svg)
