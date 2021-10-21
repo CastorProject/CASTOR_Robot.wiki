@@ -31,7 +31,10 @@ Below is a link to the sewing patterns in real size ([**Link**](https://pruebaco
 | 25 | Polyethylene Foam 0.5'' |
 
 ## Example
+In the design guides you will find different **pdf files**. Below is an example of what is found in the files. Specifically, in the file head.pdf you will find at the top the different views of the piece. 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Example1.svg)
+
+Following that, you will find on the right side the corresponding sewing pattern numbered in blue and in some cases a x2 or x3 indicating that this piece must be made that number of times.
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Example2.svg)
 
 ## How to dress CASTOR?
