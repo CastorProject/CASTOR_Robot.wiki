@@ -1,34 +1,34 @@
 This section contains instructions for making the CASTOR robot's outfit.
 
-Below is a link to the sewing patterns in real size ([**Link**](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/EmJ71Tqpi8xDhDWdsFavmu8B56pyEHeKwvCxt_nE-7Ohow?e=Hampal)). These are numbered from 1 to 25. Also, in the following link you will find some guides that will help in the design of the outfit ([**Link**](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/EuNSVR_e-FZNpij43b0I8ncB5Y7bEIudyA0vZ2mzOZT7_g?e=tfA0lN)). On the other hand, next you will find a table that contains the number of the sewing pattern, the required component, and the quantity of patterns
+Below is a link to the sewing patterns in real size ([**Link**](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/EmJ71Tqpi8xDhDWdsFavmu8B56pyEHeKwvCxt_nE-7Ohow?e=Hampal)). These are numbered from 1 to 25. Also, in the following link you will find some guides that will help in the design of the outfit ([**Link**](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/EuNSVR_e-FZNpij43b0I8ncB5Y7bEIudyA0vZ2mzOZT7_g?e=tfA0lN)). On the other hand, next you will find a table that contains the number of the sewing pattern and the required material.
 
-| Sewing Pattern | Components | Quantity |
-| - | - | - |
-| 1 | Leather - Green Color | 1 |
-| 2 | Leather - Green Color | 1 |
-| 3 | Leather - Metallic Color | 1 |
-| 4 | Leather - Metallic Color | 1 |
-| 5 | Leather - Metallic Color | 2 |
-| 6 | Leather - Metallic Color | 2 |
-| 7 | Leather - Metallic Color | 1 |
-| 8 | Leather - Metallic Color | 2 |
-| 9 | Leather - Metallic Color | 3 |
-| 10 | Leather - Metallic Color | 1 |
-| 11 | Stretch Fabric - M. Navy Color | 2 |
-| 12 | Leather - Metallic Color | 1 |
-| 13 | Stretch Fabric - M. Navy Color | 1 |
-| 14 | Stretch Fabric - M. Navy Color | 2 |
-| 15 | Leather - Beige Color | 4 |
-| 16 | Leather - Metallic Color | 1 |
-| 17 | Leather - Metallic Color | 1 |
-| 18 | Leather - Metallic Color | 1 |
-| 19 | Leather - Metallic Color | 1 |
-| 20 | Leather - Metallic Color | 1 |
-| 21 | Leather - Metallic Color | 1 |
-| 22 | Leather - Metallic Color | 1 |
-| 23 | Leather - Black Color | 2 |
-| 24 | Polyethylene Foam 0.5'' | 1 |
-| 25 | Polyethylene Foam 0.5'' | 1 |
+| Sewing Pattern | Materials|
+| - | - |
+| 1 | Leather - Green Color |
+| 2 | Leather - Green Color |
+| 3 | Leather - Metallic Color |
+| 4 | Leather - Metallic Color |
+| 5 | Leather - Metallic Color |
+| 6 | Leather - Metallic Color |
+| 7 | Leather - Metallic Color |
+| 8 | Leather - Metallic Color |
+| 9 | Leather - Metallic Color |
+| 10 | Leather - Metallic Color |
+| 11 | Stretch Fabric - M. Navy Color |
+| 12 | Leather - Metallic Color |
+| 13 | Stretch Fabric - M. Navy Color |
+| 14 | Stretch Fabric - M. Navy Color |
+| 15 | Leather - Beige Color |
+| 16 | Leather - Metallic Color |
+| 17 | Leather - Metallic Color |
+| 18 | Leather - Metallic Color |
+| 19 | Leather - Metallic Color |
+| 20 | Leather - Metallic Color |
+| 21 | Leather - Metallic Color |
+| 22 | Leather - Metallic Color |
+| 23 | Leather - Black Color |
+| 24 | Polyethylene Foam 0.5'' |
+| 25 | Polyethylene Foam 0.5'' |
 
 ## Example
 
