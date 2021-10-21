@@ -11,7 +11,7 @@ Clone repositories on SD 1:
 
 `git clone https://github.com/CastorProject/botbuilder.git`
 
-* Eyes and OnoHat Board Repository
+* OnoHat Board Repository
 
 `git clone https://github.com/CastorProject/opsoro-workbench.git`
 
