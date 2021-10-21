@@ -4,7 +4,7 @@
 | - | - | - |
 | 1 | Leather - Green Color | 1 |
 | 2 | Leather - Green Color | 1 |
-| 3 | Leather - Metallic Color | 1 |
+| 3 | > Leather - Metallic Color | 1 |
 | 4 | Leather - Metallic Color | 1 |
 | 5 | Leather - Metallic Color | 2 |
 | 6 | Leather - Metallic Color | 2 |
