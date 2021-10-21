@@ -1,6 +1,7 @@
 # Robot Skin
 
 | Seewing Pattern | Components | Quantity |
+| - | - | - |
 | 1 | Leather - Green Color | 1 |
 | 2 | Leather - Green Color | 1 |
 | 3 | Leather - Metallic Color | 1 |
