@@ -24,7 +24,9 @@
 | 20 | Leather - Metallic Color | 1 |
 | 21 | Leather - Metallic Color | 1 |
 | 22 | Leather - Metallic Color | 1 |
-| 23 | - | 2 |
+| 23 | Polyethylene Foam 0.5'' | 2 |
+| 24 | Polyethylene Foam 0.5'' | 1 |
+| 25 | Polyethylene Foam 0.5'' | 1 |
 
 ## How to dress CASTOR?
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/Robot_Skin_Images/Guide_Robot.svg)
