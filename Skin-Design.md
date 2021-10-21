@@ -6,10 +6,12 @@
 | 2 | Leather - Green Color | 1 |
 | 3 | Leather - Metallic Color | 1 |
 | 4 | Leather - Metallic Color | 1 |
-| 5 | Leather - Metallic Color | 2 |
+| 5 | * Leather - Metallic Color * Zipper | 2 |
 | 6 | Leather - Metallic Color | 2 |
 | 14 | Stretch Fabric - M. Navy Color | 2 |
 | 15 | Leather - Beige Color | 4 |
+| 16 | Leather - Metallic Color | 1 |
+| 17 | Leather - Metallic Color | 1 |
 | 18 | Leather - Metallic Color | 1 |
 | 19 | Leather - Metallic Color | 1 |
 | 20 | Leather - Metallic Color | 1 |
