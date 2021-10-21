@@ -1,6 +1,8 @@
-# Robot Skin
+This section contains instructions for making the CASTOR robot's outfit.
 
-| Seewing Pattern | Components | Quantity |
+Below is a link to the sewing patterns in real size. These are numbered from 1 to 24. Also, in the following link you will find some guides that will help in the design of the outfit. On the other hand, next you will find a table that contains the number of the sewing pattern, the required component, and the quantity of patterns
+
+| Sewing Pattern | Components | Quantity |
 | - | - | - |
 | 1 | Leather - Green Color | 1 |
 | 2 | Leather - Green Color | 1 |
