@@ -46,7 +46,7 @@ _Note: Links and images are references._
 | Zipper | 1 | [Link](https://www.amazon.com/Seeking-ROAM-Invisible-Zippers-Pieces/dp/B07V6MYBVZ) | <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Zipper.jpg" width=15% height=15%>
 | Aluminium Rod 1/4 '' | 4 | [Link](https://www.amazon.com/Glarks-Aluminum-Straight-Helicopter-Airplane/dp/B07KJ71T13) | <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Aluminium%20Rod.jpg" width=65% height=65%> |
 | Plastic Folder | 1 | [Link](https://www.amazon.com/JAM-Laminated-Pocket-Glossy-Folders/dp/B00W2HXTD4) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Plastic%20Folder.jpg) |
-| Aluminum Round Straight Tubing 1'' | 2 | [Link](https://www.amazon.com/HPS-AST-100-Seamless-Aluminum-Thickness/dp/B014GXM3AG) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Aluminum%20Round%20Straight%20Tubing.jpg) |
+| Aluminum Round Straight Tubing 8mm | 2 | [Link](https://www.amazon.com/uxcell-Seamless-Aluminum-Straight-Tubing/dp/B07W972WWG/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Aluminum%20Round%20Straight%20Tubing.jpg) |
 
 Now, let's get [Build](https://github.com/CastorProject/CASTOR_Robot/wiki/Structure-Building) the structure.
 
