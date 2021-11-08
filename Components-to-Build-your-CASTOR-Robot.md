@@ -5,8 +5,8 @@ _Note: Links and images are references._
 | Component | Quantity | Link | Image |
 | - | - | - | - |
 | Pneumatic Pistons 60N | 2 | [Link](https://www.amazon.com/MOSILVERON-Support-Storage-Opening-Cabinet/dp/B07ZYR76S1) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Pneumatic%20Pistons%2060N.jpg) |
-| Bearing DiIn6-DiO16 | 4 | [Link](https://www.amazon.com/uxcell-R1660ZZ-Groove-Bearings-Shielded/dp/B082PVJJTR) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Bearing%20DiIn6-DiO16.jpg) | 
-| Bearing DiIn10-DiO19 | 16 | [Link](https://www.amazon.com/uxcell-6800-2RS-Bearing-1180800-Bearings/dp/B07FW8P57M) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Bearing%20DiIn10-DiO19.jpg) |
+| Bearing Di In 6mm - DiO 16mm | 4 | [Link](https://www.amazon.com/uxcell-R1660ZZ-Groove-Bearings-Shielded/dp/B082PVJJTR) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Bearing%20DiIn6-DiO16.jpg) | 
+| Bearing DiIn 10mm - DiO 19mm | 16 | [Link](https://www.amazon.com/uxcell-6800-2RS-Bearing-1180800-Bearings/dp/B07FW8P57M) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Bearing%20DiIn10-DiO19.jpg) |
 | PLA Filament | - | [Link](https://www.amazon.com/Filament-TECBEARS-Printing-Dimensional-No-Tangle/dp/B0817W1CLN) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/PLA%20Filament.jpg) |
 | TPU Filament | - | [Link](https://www.amazon.com/Overture-Filament-Flexible-Consumables-Dimensional/dp/B07VDP2S3P) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/TPU%20Filament.jpg) |
 | Filaflex 2,85mm | - | [Link](https://recreus.com/gb/filaments/7-filaflex-95a.html) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Filaflex%202%2C85mm.jpg) |
@@ -46,7 +46,7 @@ _Note: Links and images are references._
 | Zipper | 1 | [Link](https://www.amazon.com/Seeking-ROAM-Invisible-Zippers-Pieces/dp/B07V6MYBVZ) | <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Zipper.jpg" width=15% height=15%>
 | Aluminium Rod 1/4 '' | 4 | [Link](https://www.amazon.com/Glarks-Aluminum-Straight-Helicopter-Airplane/dp/B07KJ71T13) | <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Aluminium%20Rod.jpg" width=65% height=65%> |
 | Plastic Folder | 1 | [Link](https://www.amazon.com/JAM-Laminated-Pocket-Glossy-Folders/dp/B00W2HXTD4) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Plastic%20Folder.jpg) |
-| Aluminum Round Straight Tubing 8mm | 2 | [Link](https://www.amazon.com/uxcell-Seamless-Aluminum-Straight-Tubing/dp/B07W972WWG/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Aluminum%20Round%20Straight%20Tubing.jpg) |
+| Aluminum Round Straight Tubing Di: 8mm | 2 | [Link](https://www.amazon.com/uxcell-Seamless-Aluminum-Straight-Tubing/dp/B07W972WWG/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Aluminum%20Round%20Straight%20Tubing.jpg) |
 
 Now, let's get [Build](https://github.com/CastorProject/CASTOR_Robot/wiki/Structure-Building) the structure.
 
