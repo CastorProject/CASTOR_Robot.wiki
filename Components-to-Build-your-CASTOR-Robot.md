@@ -19,8 +19,8 @@ _Note: Links and images are references._
 | Servomotor TowerPro MG996R | 5 | [Link](https://www.digikey.com/en/products/detail/terasic-inc/FXX-3037-TOP/7044113?s=N4IgjCBcoLQBxVAYygMwIYBsDOBTANCAPZQDaIA7BRALoC%2BdhATGSAGIAaHMAzAAw8KMACoB5AAoh6QA) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Servomotor%20TowerPro%20MG996R.jpg) |
 | Servo Extension Lead Wire Cable | 5 | [Link](https://www.digikey.com/en/products/detail/dfrobot/FIT0033/7597074) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Servo%20Extension%20Lead%20Wire%20Cable.jpg) |
 | Raspberry Pi 3 Model B+ | 2 | [Link](https://www.digikey.com/en/products/detail/raspberry-pi/RASPBERRY-PI-3-MODEL-B/8571724) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Raspberry%20Pi%203%20Model%20B%2B.jpg) |
-| SD Card 64 GB	| 2 | [Link](https://www.amazon.com/SanDisk-Ultra-microSDHC-Memory-Adapter/dp/B08GYBBBBH) | - |
-| Opsoro Board | 1 | - | - |
+| SD Card 64 GB	| 2 | [Link](https://www.amazon.com/SanDisk-Ultra-microSDHC-Memory-Adapter/dp/B08GYBBBBH) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/servomotor_driver.webp) |
+| 16-Channel 12-bit PWM/Servo Driver | 1 | [Link](https://www.digikey.com/en/products/detail/adafruit-industries-llc/815/4990757) | - |
 | LM2596 DC-DC Voltage Regulator Adjustable | 1 |[Link](https://www.digikey.com/en/products/detail/dfrobot/DFR0379/7087190?s=N4IgTCBcDaICIDEBKAGAzAdgJwgLoF8g) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/LM2596%20DC-DC%20Voltage%20Regulator%20Adjustable.jpg) |
 | Power Supply 12V and >5A | 1 | [Link](https://www.digikey.com/en/products/detail/delta-electronics/ADT-060A12AA-B-A/10312997) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Power%20Supply%2012V%205A.jpg) |
 | Adafruit Animated Eyes Bonnet for Raspberry Pi Pack | 1 | [Link](https://www.adafruit.com/product/3813) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Adafruit%20Animated%20Eyes%20Bonnet%20for%20Raspberry%20Pi%20Pack.jpg) |
