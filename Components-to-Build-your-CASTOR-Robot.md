@@ -12,7 +12,8 @@ _Note: Links and images are references._
 | TPU Filament | - | [Link](https://www.amazon.com/Overture-Filament-Flexible-Consumables-Dimensional/dp/B07VDP2S3P) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/TPU%20Filament.jpg) |
 | Filaflex 2,85mm | - | [Link](https://recreus.com/gb/filaments/7-filaflex-95a.html) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Filaflex%202%2C85mm.jpg) |
 | Advanced Superline Braid Sufix 832 | - | [Link](https://www.amazon.com/Sufix-Braid-Line-Lo-Vis-Green/dp/B00YNQX5S6) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Advanced%20Superline%20Braid%20Sufix%20832.jpg) |
-| Dynamixel AX-12A | 7 | [Link](https://www.robotis.us/dynamixel-ax-12a/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Dynamixel%20AX-12A.jpg) |
+| Dynamixel AX-12A | 5 | [Link](https://www.robotis.us/dynamixel-ax-12a/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Dynamixel%20AX-12A.jpg) |
+| Dynamixel MX-106T | 2 | [Link](https://www.robotis.us/dynamixel-mx-106t/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Dynamixel%20MX-106.jpg) |
 | Dynamixel AX/MX 3Pin Bus Hub | 1 | [Link](https://www.robotis.us/3p-extension-pcb/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/Dynamixel%20AX_MX%203Pin%20Bus%20Hub.jpg) |
 | SMPS2 Dynamixel: Power Supply | 1 | [Link](https://www.robotis.us/smps2dynamixel/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/SMPS2%20Dynamixel_%20Power%20Supply.jpg) |
 | U2D2 Dynamixel Programmer | 1 | [Link](https://www.robotis.us/u2d2/) | ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Components/U2D2%20Dynamixel%20Programmer.jpg) |
