@@ -15,17 +15,20 @@ Please follow the next steps to connect all electronic components.
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Dynamixel_Network.svg)
 
+### - Adafruit Snake Eyes Bonnet - Raspberry Pi 2
+
+<img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/EyesBonnet_RaspberryPi.svg" width="400" height="400">
+
 ### - Adafruit Snake Eyes Bonnet - TFT Screens
 For assembly Adafruit Snake Eyes Bonnet with TFT Screens, please follow this [tutorial](https://learn.adafruit.com/animated-snake-eyes-bonnet-for-raspberry-pi/hardware-assembly)
 
 ![HeadServo_connection](https://github.com/CastorProject/CASTOR_Robot/assets/66782904/75187a63-ad88-4608-80fd-4f45b0bd7c9a)
 
-
 <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/TFTScreens_EyesBonnet.svg" width="400" height="400">
 
-### - Adafruit Snake Eyes Bonnet - Raspberry Pi 2
+### - Adafruit Snake Eyes Bonnet to Face Servo Motors 
 
-<img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/EyesBonnet_RaspberryPi.svg" width="400" height="400">
+![HeadServo_connection](https://github.com/CastorProject/CASTOR_Robot/assets/66782904/75187a63-ad88-4608-80fd-4f45b0bd7c9a)
 
 ### - Raspberry Pi 1 - Raspberry Pi 2
 <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Ethernet.svg" width="700" height="700">
