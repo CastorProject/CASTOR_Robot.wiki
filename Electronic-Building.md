@@ -28,6 +28,7 @@ For assembly Adafruit Snake Eyes Bonnet with TFT Screens, please follow this [tu
 Note: I2C Connection from the [PCA9685 servo motor sheild] to [Adafruit Snake Eyes Bonnet] is done on purpose: 
 
 SCL[PCA9685 servo motor shield] >>>>SDA[Adafruit Snake Eyes Bonnet] 
+
 SDA[PCA9685 servo motor shield] >>>>SCL[Adafruit Snake Eyes Bonnet]
  
 This is because the labelling of the [Adafruit Snake Eyes Bonnet] is wrong
