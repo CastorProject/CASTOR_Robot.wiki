@@ -34,7 +34,7 @@ SCL[PCA9685 servo motor shield] >>>>SDA[Adafruit Snake Eyes Bonnet]
 
 SDA[PCA9685 servo motor shield] >>>>SCL[Adafruit Snake Eyes Bonnet]
  
-This is because the labelling of the [Adafruit Snake Eyes Bonnet] is wrong
+This is because the label of pins on the [Adafruit Snake Eyes Bonnet] is wrong.
 
 ![HeadServo_connection](https://github.com/CastorProject/CASTOR_Robot/assets/66782904/75187a63-ad88-4608-80fd-4f45b0bd7c9a)
 
