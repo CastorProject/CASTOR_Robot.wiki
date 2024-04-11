@@ -16,7 +16,7 @@
 * Figure 2 shows all connections
 
 <div align="center">
- <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power_CASTOR.svg">
+ <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Power_CASTOR.jpg">
  <p>Fig. 2 Power Diagram</p>
 </div>
 
