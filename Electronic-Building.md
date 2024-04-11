@@ -9,7 +9,7 @@ Please follow the next steps to connect all electronic components.
 
 ### - General view of CASTOR
 
-![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/imagen_mod.pdf)
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/d112935d_1.png)
 
 ### - U2D2 Dynamixel - Raspberry Pi
 
