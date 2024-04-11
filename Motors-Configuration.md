@@ -12,8 +12,6 @@ Once the structure is built, continue with Dynamixel motors configuration.
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/CASTOR_Robot.svg)
 
-![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Face_Motors_page-0001.jpg)
-
 For the PC connection, you can follow this [tutorial](http://emanual.robotis.com/docs/en/software/rplus1/dynamixel_wizard/)
 
 2. Adjust the range of motion of the motor and stablish the next parameters:
@@ -22,6 +20,11 @@ For the PC connection, you can follow this [tutorial](http://emanual.robotis.com
   - init: initial value of the motor registered.
 
 (These values must guarantee that the hinge set does not have contact with another part of the CASTOR robot).
+
+## Towerpro Motors Configuration
+The angles must be adjusted for each emotion, this depends on each configuration so it must be done by you.
+
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Face_Motors_page-0001.jpg)
 
 Now continue with the [Building](https://github.com/CastorProject/CASTOR_Robot/wiki/Electronic-Building) of Electronic part.
 
