@@ -7,7 +7,7 @@ BalenaEtcher is recommended to copy the image into the SD Cards (https://www.bal
 ## Components Connection
 Please follow the next steps to connect all electronic components.
 
-### - U2D2 Dynamixel - Raspberry Pi 1
+### - U2D2 Dynamixel - Raspberry P
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Raspberry_Pi%20U2D2.svg)
 
@@ -15,7 +15,7 @@ Please follow the next steps to connect all electronic components.
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Dynamixel_Network.svg)
 
-### - Adafruit Snake Eyes Bonnet - Raspberry Pi 2
+### - Adafruit Snake Eyes Bonnet - Raspberry Pi
 
 <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/EyesBonnet_RaspberryPi.svg" width="400" height="400">
 
@@ -37,9 +37,6 @@ SDA[PCA9685 servo motor shield] >>>>SCL[Adafruit Snake Eyes Bonnet]
 This is because the label of pins on the [Adafruit Snake Eyes Bonnet] is wrong.
 
 ![HeadServo_connection](https://github.com/CastorProject/CASTOR_Robot/assets/66782904/75187a63-ad88-4608-80fd-4f45b0bd7c9a)
-
-### - Raspberry Pi 1 - Raspberry Pi 2
-<img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Ethernet.svg" width="700" height="700">
 
 Let's continue with [How to Power Up CASTOR Robot?](https://github.com/CastorProject/CASTOR_Robot/wiki/How-to-Power-Up-CASTOR-Robot%3F)
 
