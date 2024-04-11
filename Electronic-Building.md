@@ -42,6 +42,10 @@ This is because the label of pins on the [Adafruit Snake Eyes Bonnet] is wrong.
 
 ![HeadServo_connection](https://github.com/CastorProject/CASTOR_Robot/assets/66782904/75187a63-ad88-4608-80fd-4f45b0bd7c9a)
 
+### - The audio
+
+For the audio, the speaker must be connected to the aux audio output of the raspberry, optionally with an amplifier or with commercial speakers in aux input mode.
+
 Let's continue with [How to Power Up CASTOR Robot?](https://github.com/CastorProject/CASTOR_Robot/wiki/How-to-Power-Up-CASTOR-Robot%3F)
 
 ## License
