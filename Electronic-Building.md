@@ -7,7 +7,11 @@ BalenaEtcher is recommended to copy the image into the SD Cards (https://www.bal
 ## Components Connection
 Please follow the next steps to connect all electronic components.
 
-### - U2D2 Dynamixel - Raspberry P
+### - General view of CASTOR
+
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/imagen_mod.pdf)
+
+### - U2D2 Dynamixel - Raspberry Pi
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Raspberry_Pi%20U2D2.svg)
 
