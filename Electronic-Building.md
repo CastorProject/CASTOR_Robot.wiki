@@ -36,9 +36,10 @@ For assembly Adafruit Snake Eyes Bonnet with TFT Screens, please follow this [tu
 ### - Adafruit Snake Eyes - Raspberry Pi (Option 2)
 
 If it is difficult to buy the Adafruit 11 pins LCD eyes, the Display IPS 1.3 SPI 240X240 RGB of 7 or 8 pins can be used and connected as:
-(Note: The 7 pins LCDs need to be modified to access to the CS pin at the BKL, follow the instructions in Link)
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/raspberry_pi_OLEDs_Esquematico.svg)
+
+(Note: The 7 pins LCDs need to be modified to access to the CS pin at the BKL, follow the instructions in [Link](https://www.instructables.com/Adding-CS-Pin-to-13-LCD/))
 
 ### - Adafruit Snake Eyes Bonnet to Face Servo Motors 
 Note: I2C Connection from the [PCA9685 servo motor sheild] to [Adafruit Snake Eyes Bonnet] is done on purpose: 
