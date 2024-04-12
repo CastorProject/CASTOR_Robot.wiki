@@ -19,7 +19,7 @@ Please follow the next steps to connect all electronic components.
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/Dynamixel_Network.svg)
 
-### - Adafruit Snake Eyes Bonnet - Raspberry Pi
+### - Adafruit Snake Eyes Bonnet - Raspberry Pi (Option 1)
 
 <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/EyesBonnet_RaspberryPi.svg" width="400" height="400">
 
@@ -30,6 +30,10 @@ For assembly Adafruit Snake Eyes Bonnet with TFT Screens, please follow this [tu
 
 
 <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/TFTScreens_EyesBonnet.svg" width="400" height="400">
+
+### - Adafruit Snake Eyes - Raspberry Pi (Option 2)
+
+![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/raspberry_pi_OLEDs_Esquematico.svg)
 
 ### - Adafruit Snake Eyes Bonnet to Face Servo Motors 
 Note: I2C Connection from the [PCA9685 servo motor sheild] to [Adafruit Snake Eyes Bonnet] is done on purpose: 
