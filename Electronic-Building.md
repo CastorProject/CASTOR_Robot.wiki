@@ -21,6 +21,8 @@ Please follow the next steps to connect all electronic components.
 
 ### - Adafruit Snake Eyes Bonnet - Raspberry Pi (Option 1)
 
+It can be found the original Adafruit LCD eyes, connecting the Bonnet with the 11 pins
+
 <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/EyesBonnet_RaspberryPi.svg" width="400" height="400">
 
 ### - Adafruit Snake Eyes Bonnet - TFT Screens
@@ -32,6 +34,9 @@ For assembly Adafruit Snake Eyes Bonnet with TFT Screens, please follow this [tu
 <img src="https://github.com/CastorProject/CASTOR_Robot/blob/master/images/TFTScreens_EyesBonnet.svg" width="400" height="400">
 
 ### - Adafruit Snake Eyes - Raspberry Pi (Option 2)
+
+If it is difficult to buy the Adafruit 11 pins LCD eyes, the Display IPS 1.3 SPI 240X240 RGB of 7 or 8 pins can be used and connected as:
+(Note: The 7 pins LCDs need to be modified to access to the CS pin at the BKL, follow the instructions in Link)
 
 ![a](https://github.com/CastorProject/CASTOR_Robot/blob/master/images/raspberry_pi_OLEDs_Esquematico.svg)
 
