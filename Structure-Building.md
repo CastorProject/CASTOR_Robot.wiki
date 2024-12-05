@@ -18,15 +18,15 @@ The following are gifs that explain the assembly of each of the parts:
 
 **Base**:
 
-![caption](https://github.com/CastorProject/castor-design/blob/master/base2.mp4)
+![caption](https://github.com/CastorProject/castor-design/blob/master/Base2.gif)
 
 **Arm**:
 
-![caption](https://github.com/CastorProject/castor-design/blob/master/arms2.mp4)
+![caption](https://github.com/CastorProject/castor-design/blob/master/Braco2.gif)
 
 **Head**:
 
-![caption](https://github.com/CastorProject/castor-design/blob/master/head2.mp4)
+![caption](https://github.com/CastorProject/castor-design/blob/master/Cabeca2.gif)
 
 Let's continue with the next [step](https://github.com/CastorProject/CASTOR_Robot/wiki/Motors-Configuration).
 
