@@ -6,6 +6,10 @@ The order in which the pieces are joined is as follows:
 
 ![a](https://github.com/CastorProject/castor-design/blob/master/SCHEME.png)
 
+And the last version 2.0 made in Brazil can be seen as follows:
+
+![a](https://github.com/CastorProject/castor-design/blob/master/SCHEME.png)
+
 Tendons are placed around the slewing bearings in the arms to increase their stiffness. These tendons are made of Filaflex 2.85 mm filament and Sufix 832  twinned around it.
 
 In the following link you will find some videos that can help in the assembly of the structure of the CASTOR robot [Link](https://pruebacorreoescuelaingeduco-my.sharepoint.com/:f:/g/personal/juan_maldonado-me_mail_escuelaing_edu_co/EmX-xN-EUf1AkExNz9KHk5EBetFfyPpfMOUGM1B81Pa_8w?e=C8rALl)
