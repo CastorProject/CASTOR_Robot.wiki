@@ -8,7 +8,7 @@ The order in which the pieces are joined is as follows:
 
 And the last version 2.0 made in Brazil can be seen as follows:
 
-![a](https://github.com/CastorProject/castor-design/blob/master/SCHEME2.png)
+![a](https://github.com/CastorProject/castor-design/blob/master/SCHEME2)
 
 Tendons are placed around the slewing bearings in the arms to increase their stiffness. These tendons are made of Filaflex 2.85 mm filament and Sufix 832  twinned around it.
 
@@ -18,15 +18,15 @@ The following are gifs that explain the assembly of each of the parts:
 
 **Base**:
 
-![caption](https://github.com/CastorProject/castor-design/blob/master/gif/base.gif)
+![caption](https://github.com/CastorProject/castor-design/blob/master/base2.mp4)
 
 **Arm**:
 
-![caption](https://github.com/CastorProject/castor-design/blob/master/gif/arm.gif)
+![caption](https://github.com/CastorProject/castor-design/blob/master/arms2.mp4)
 
 **Head**:
 
-![caption](https://github.com/CastorProject/castor-design/blob/master/gif/head.gif)
+![caption](https://github.com/CastorProject/castor-design/blob/master/head2.mp4)
 
 Let's continue with the next [step](https://github.com/CastorProject/CASTOR_Robot/wiki/Motors-Configuration).
 
